@@ -1,0 +1,24 @@
+{
+  "status": "passed",
+  "file": "main_submission.pdf",
+  "sha256": "e023e59f8002290fc90c6cdd37b16e7aa7891bfdca62459922c1e1daea67e0b7",
+  "pages": 15,
+  "first_reference_page": 14,
+  "pages_before_references": 13,
+  "author_metadata": "",
+  "anonymous_author_block": true,
+  "personal_identifiers_in_body": false,
+  "all_fonts_embedded": true,
+  "font_resources": 21,
+  "bibliography_entries": 22,
+  "new_dois_and_openalex_ids_present": 6,
+  "undefined_references_or_citations": false,
+  "overfull_boxes": false,
+  "underfull_vbox_diagnostics": [],
+  "remaining_warnings": [
+    "Package amsmath Warning: Unable to redefine math accent \\vec."
+  ],
+  "tagged_accessibility_certified": false,
+  "self_citation": "Normal third-person bibliographic citation retained; no anonymity guarantee",
+  "visual_review": "Separate rendered-page inspection required"
+}

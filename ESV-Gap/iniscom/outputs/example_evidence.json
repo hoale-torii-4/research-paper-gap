@@ -1,0 +1,876 @@
+{
+  "cutoff": 2022,
+  "horizon": 3,
+  "unique_corpus_works": 194221,
+  "interpretation": "Lexical evidence trace; selected examples are illustrative, not label validation",
+  "pairs": [
+    {
+      "pair": [
+        "RIS",
+        "semantic communication"
+      ],
+      "prior_records": [],
+      "window_records": [
+        {
+          "id": "W4382119085",
+          "year": 2023,
+          "title": "Semantic Communications for Wireless Sensing: RIS-Aided Encoding and Self-Supervised Decoding",
+          "abstract": "Semantic communications can reduce the resource consumption by transmitting task-related semantic information extracted from source messages. However, when the source messages are utilized for various tasks, e.g., wireless sensing data for localization and activities detection, semantic communication technique is difficult to be implemented because of the increased processing complexity. In this paper, we propose the inverse semantic communications as a new paradigm. Instead of extracting semantic information from messages, we aim to encode the task-related source messages into a hyper-source message for data transmission or storage. Following this paradigm, we design an inverse semantic-aware wireless sensing framework with three algorithms for data sampling, reconfigurable intelligent surface (RIS)-aided encoding, and self-supervised decoding, respectively. Specifically, on the one hand, we propose a novel RIS hardware design for encoding several signal spectrums into one MetaSpectrum. To select the task-related signal spectrums for achieving efficient encoding, a semantic hash sampling method is introduced. On the other hand, we propose a self-supervised learning method for decoding the MetaSpectrums to obtain the original signal spectrums. Using the sensing data collected from real-world, we show that our framework can reduce the data volume by 95% compared to that before encoding, without affecting the accomplishment of sensing tasks. Moreover, compared with the typically used uniform sampling scheme, the proposed semantic hash sampling scheme can achieve 67% lower mean squared error in recovering the sensing parameters. In addition, experiment results demonstrate that the amplitude response matrix of the RIS enables the encryption of the sensing data. The code for this paper is available athttps://github.com/HongyangDu/SemSensing.",
+          "corpus_topic": "T11458",
+          "url": "https://openalex.org/W4382119085",
+          "same_sentence": true,
+          "matching_sentences": [
+            "Semantic Communications for Wireless Sensing: RIS-Aided Encoding and Self-Supervised Decoding"
+          ]
+        },
+        {
+          "id": "W4389538543",
+          "year": 2023,
+          "title": "Distributed Machine Learning for UAV Swarms: Computing, Sensing, and Semantics",
+          "abstract": "The unmanned aerial vehicle (UAV) swarms have shown great potential to serve next-generation communication networks with their extraordinary flexibility, affordability, and the ability to collaboratively and autonomously provide Line-of-Sight (LoS) services. However, autonomous collaboration under wireless dynamics is challenging. Distributed learning (DL) provides a chance for the UAV swarms to operate intelligently under sophisticated dynamics, such that they can be applied to wireless communication service scenarios, as well as applications including multidirectional remote surveillance, and target tracking. In this survey, we first introduce several popular DL frameworks that are capable of managing a UAV swarm, these include federated learning (FL), multiagent reinforcement learning (MARL), distributed inference (DI), and split learning (SL). We also present a comprehensive overview of how these DL frameworks manage UAV swarms in regard to trajectory design, power control, wireless resource allocation, user assignment, perception, and satellite–drone integration. Then, we present several state-of-the-art applications of UAV swarms in wireless communication systems, such as reconfigurable intelligent surfaces (RISs), virtual reality (VR), and semantic communications (SemComs), and discuss the problems and challenges that DL-enabled UAV swarms can solve in these applications. Finally, we describe open problems of using DL in UAV swarms and future research directions of DL-enabled UAV swarms. In summary, this survey provides a concise survey of various DL applications for UAV swarms in extensive scenarios.",
+          "corpus_topic": "T11133",
+          "url": "https://openalex.org/W4389538543",
+          "same_sentence": true,
+          "matching_sentences": [
+            "Then, we present several state-of-the-art applications of UAV swarms in wireless communication systems, such as reconfigurable intelligent surfaces (RISs), virtual reality (VR), and semantic communications (SemComs), and discuss the problems and challenges that DL-enabled UAV swarms can solve in these applications."
+          ]
+        },
+        {
+          "id": "W4392172832",
+          "year": 2024,
+          "title": "RIS-Enhanced Semantic Communications Adaptive to User Requirements",
+          "abstract": "Semantic communication, through the interpretation of the semantic meaning of transmitted data, effectively reduces the required bandwidth. However, current deep learning-based methods face limitations due to their reliance on joint source-channel coding and end-to-end training, hindering adaptability to new channels and user demands. In this study, we introduce the Reconfigurable Intelligent Surface-Semantic Communication (RIS-SC) framework as a solution. This framework dynamically allocates semantic content, leveraging varying degrees of RIS assistance to cater to the evolving needs of users. It takes into account factors such as user mobility and obstacles in the line of sight, enabling the RIS resource to preserve essential semantics even in challenging channel conditions. While this ensures the preservation of core semantics in difficult channel conditions, it may also lead to the loss of some non-essential semantic details under extreme conditions. To counteract this, we have incorporated a reconstruction method that deduces the missing semantic elements, thereby enhancing visual understanding. The RIS-SC framework stands out for its adaptability, ensuring optimal resource distribution for users under favorable conditions and maintaining visual clarity in challenging scenarios. Simulations validate the effectiveness and adaptability of our approach in diverse channel conditions and user demands.",
+          "corpus_topic": "T11458",
+          "url": "https://openalex.org/W4392172832",
+          "same_sentence": true,
+          "matching_sentences": [
+            "RIS-Enhanced Semantic Communications Adaptive to User Requirements",
+            "In this study, we introduce the Reconfigurable Intelligent Surface-Semantic Communication (RIS-SC) framework as a solution."
+          ]
+        },
+        {
+          "id": "W4393372927",
+          "year": 2024,
+          "title": "STAR-RIS-Assisted Privacy Protection in Semantic Communication System",
+          "abstract": "Semantic communication (SemCom) has emerged as a promising architecture in the realm of intelligent communication paradigms. SemCom involves extracting and compressing the core information at the transmitter while enabling the receiver to interpret it based on established knowledge bases (KBs). This approach enhances communication efficiency greatly. However, the open nature of wireless transmission and the presence of homogeneous KBs among subscribers of identical data type pose a risk of privacy leakage in SemCom. To address this challenge, we propose to leverage the simultaneous transmitting and reflecting reconfigurable intelligent surface (STAR-RIS) to achieve privacy protection in a SemCom system. In this system, the STAR-RIS is utilized to enhance the signal transmission of the SemCom between a base station and a destination user, as well as to convert the signal to interference specifically for the eavesdropper (Eve). Simulation results demonstrate that our generated task-level disturbance outperforms other benchmarks in protecting SemCom privacy, as evidenced by the significantly lower task success rate achieved by Eve.",
+          "corpus_topic": "T11458",
+          "url": "https://openalex.org/W4393372927",
+          "same_sentence": true,
+          "matching_sentences": [
+            "STAR-RIS-Assisted Privacy Protection in Semantic Communication System"
+          ]
+        },
+        {
+          "id": "W4394564309",
+          "year": 2024,
+          "title": "A Novel RIS-Aided Optimization Strategy for Semantic Communication System",
+          "abstract": "Reconfigurable intelligent surfaces (RISs) are programmable metasurfaces capable of optimizing signal strength and reducing interference, serving as key components in maintaining the integrity of semantic information during transmission. This study explores the establishment of additional semantic transmission and reflection pathways by deploying RISs in different cells. An optimization strategy, maximizing mutual information (MI) for quality of experience (QoE)-aware modeling of the R-SC system (QR-SC), is proposed to enhance both semantic and communication performance. Additionally, a QoE-aware model is utilized for users to gauge semantic transmission performance. Experimental results indicate that QR-SC can elevate the performance of semantic communication while ensuring reliable transmission, highlighting the substantial potential of RIS in digital and energy simultaneous transmission.",
+          "corpus_topic": "T11458",
+          "url": "https://openalex.org/W4394564309",
+          "same_sentence": true,
+          "matching_sentences": [
+            "A Novel RIS-Aided Optimization Strategy for Semantic Communication System",
+            "Experimental results indicate that QR-SC can elevate the performance of semantic communication while ensuring reliable transmission, highlighting the substantial potential of RIS in digital and energy simultaneous transmission."
+          ]
+        },
+        {
+          "id": "W4394828408",
+          "year": 2024,
+          "title": "RIS-Based on-the-Air Semantic Communications — A Diffractional Deep Neural Network Approach",
+          "abstract": "Semantic communication has attracted a lot of attention due to its salient features in achieving a higher transmission efficiency by focusing on semantic information delivery rather than bit-level data transmission. However, the current AI-based semantic communications rely on digital hardware for implementation. With the rapid advancement of reconfigurable intelligence surfaces (RISs), a new approach with on-the-air diffractional deep neural networks (D2NN) can be utilized to enable semantic communications in the wave domain. This article proposes a new paradigm of RIS-based on-the-air semantic communications, where the computations take place inherently as wireless signals pass through RISs. We present a system model and discuss the issues with data and control flows in this scheme, followed by a performance analysis with image transmission as an example. Compared to traditional digital hardware based approaches, RIS-based semantic communications offer many appealing characteristics, such as light-speed computation, low power consumption, and ability to handle multiple tasks simultaneously.",
+          "corpus_topic": "T11458",
+          "url": "https://openalex.org/W4394828408",
+          "same_sentence": true,
+          "matching_sentences": [
+            "RIS-Based on-the-Air Semantic Communications — A Diffractional Deep Neural Network Approach",
+            "This article proposes a new paradigm of RIS-based on-the-air semantic communications, where the computations take place inherently as wireless signals pass through RISs.",
+            "Compared to traditional digital hardware based approaches, RIS-based semantic communications offer many appealing characteristics, such as light-speed computation, low power consumption, and ability to handle multiple tasks simultaneously."
+          ]
+        },
+        {
+          "id": "W4395686024",
+          "year": 2024,
+          "title": "Rate splitting with semantics as a generalized multi-access framework for intelligent reflecting surfaces",
+          "abstract": "The rapid advancement of modern communication technologies necessitates the development of generalized multi-access frameworks and the continuous implementation of rate splitting, augmented with semantic awareness. This trend, coupled with the mounting pressure on wireless services, underscores the need for intelligent approaches to radio signal propagation. In response to these challenges, intelligent reflecting surfaces (IRS) have garnered significant attention for their ability to control data transmission systems in a goal-oriented and dynamic manner. This innovation is largely attributed to equitable resource allocation and the dynamic enhancement of network performance. However, the integration of rate-splitting multi-access (RSMA) architecture with semantic considerations imposes stringent requirements on IRS platforms to ensure seamless connectivity and broad coverage for a diverse user base without interference. Semantic communications hinge on a knowledge base-a centralized repository of integrated information related to the transmitted data-which becomes critically important in multi-antenna scenarios. This article proposes a novel set of design strategies for RSMA-IRS systems, enabled by reconfigurable intelligent surface synergizing with semantic communication principles. An experimental analysis is presented, demonstrating the effectiveness of these design guidelines in the context of Beyond 5G/6G communication systems. The RSMA-IRS model, infused with semantic communication, offers a promising solution for future wireless networks. Performance evaluations of the proposed approach reveal that, despite an increase in the number of users, the delay in the RSMA-IRS framework incorporating semantics is 2.94% less than that of a RSMA-IRS system without semantic integration.",
+          "corpus_topic": "T11458",
+          "url": "https://openalex.org/W4395686024",
+          "same_sentence": true,
+          "matching_sentences": [
+            "This article proposes a novel set of design strategies for RSMA-IRS systems, enabled by reconfigurable intelligent surface synergizing with semantic communication principles.",
+            "The RSMA-IRS model, infused with semantic communication, offers a promising solution for future wireless networks."
+          ]
+        },
+        {
+          "id": "W4399310796",
+          "year": 2024,
+          "title": "Enhanced Semantic Information Transfer on RIS-Assisted Communication Systems",
+          "abstract": "In order to achieve high-reliability transmission and high-fidelity reception of important semantics over long-distance or unfavorable channel conditions, a Reconfigurable Intelligent Surface (RIS)-assisted semantic communication system (RISSCS) is proposed in this letter. To enhance the performance of RIS-SCS, an optimization problem on maximizing the semantic fidelity is formulated. This requires a cross-layer design of the beamforming in the physical layer and the network training in the semantic layer, which is intractable due to the different mechanisms and mutually coupled variables. To provide insights, an efficient hierarchical optimization framework is proposed, in which the active pre-coding beamforming vector at the source and the passive phase shifts at the RIS are first jointly optimized to form favorable channels, based on which the corresponding semantic neural networks are trained in an end-to-end manner. Simulation results verify the performance gains achieved by the proposed RIS-SCS. Specifically, under unfavorable channel conditions with severe path-loss attenuations or in power constrained regime, the proposed RIS-SCS demonstrates superior performance and robustness compared to the case without RIS.",
+          "corpus_topic": "T11458",
+          "url": "https://openalex.org/W4399310796",
+          "same_sentence": true,
+          "matching_sentences": [
+            "In order to achieve high-reliability transmission and high-fidelity reception of important semantics over long-distance or unfavorable channel conditions, a Reconfigurable Intelligent Surface (RIS)-assisted semantic communication system (RISSCS) is proposed in this letter."
+          ]
+        },
+        {
+          "id": "W4399322697",
+          "year": 2024,
+          "title": "A DRL-based resource allocation for IRS-enhanced semantic spectrum sharing networks",
+          "abstract": "Abstract Semantic communication and spectrum sharing are pivotal technologies in addressing the perennial challenge of scarce spectrum resources for the sixth-generation (6G) communication networks. Notably, scant attention has been devoted to investigating semantic resource allocation within spectrum sharing semantic communication networks, thereby constraining the full exploitation of spectrum efficiency. To mitigate interference issues between primary users and secondary users while augmenting legitimate signal strength, the introduction of Intelligent Reflective Surfaces (IRS) emerges as a salient solution. In this study, we delve into the intricacies of resource allocation for IRS-enhanced semantic spectrum sharing networks. Our focal point is the maximization of semantic spectral efficiency (S-SE) for the secondary semantic network while upholding the minimum quality of service standards for the primary semantic network. This entails the joint optimization of parameters such as semantic symbol allocation, subchannel allocation, reflective coefficients of IRS elements, and beamforming adjustment of secondary base station. Recognizing computational intricacies and interdependence of variables in the non-convex optimization problem formulated, we present a judicious approach: a hybrid intelligent resource allocation approach leveraging dueling double-deep Q networks coupled with the twin-delayed deep deterministic policy. Simulation results unequivocally affirm the efficacy of our proposed resource allocation approach, showcasing its superior performance relative to baseline schemes. Our approach markedly enhances the S-SE of the secondary network, thereby establishing its prowess in advancing the frontiers of semantic spectrum sharing (S-SE).",
+          "corpus_topic": "T11458",
+          "url": "https://openalex.org/W4399322697",
+          "same_sentence": false,
+          "matching_sentences": []
+        },
+        {
+          "id": "W4399376062",
+          "year": 2024,
+          "title": "A Joint Communication and Computation Design for Distributed RIS-Assisted Probabilistic Semantic Communication in IIoT",
+          "abstract": "The advent of Industry 4.0 has positioned the industrial Internet of Things (IIoT) as a cornerstone of future industry. In this article, the problem of spectral-efficient communication and computation resource allocation for distributed reconfigurable intelligent surfaces (RISs) assisted probabilistic semantic communication (PSC) in IIoT is investigated. In the considered model, multiple RISs are deployed to serve multiple users, while PSC adopts compute-then-transmit protocol to reduce the size of the transmission data. To support the high-rate transmission, the semantic compression ratio, transmit power allocation, and distributed RISs deployment must be jointly considered. This joint communication and computation problem is formulated as an optimization problem whose goal is to maximize the sum semantic-aware transmission rate of the system under the total transmit power, phase shift, RIS-user association, and semantic compression ratio constraints. To solve this problem, a many-to-many matching scheme is proposed to solve the RIS-user association subproblem, the semantic compression ratio subproblem is addressed following the greedy policy, while the phase shift of RIS can be optimized using the tensor-based beamforming. Numerical results verify the superiority of the proposed algorithm.",
+          "corpus_topic": "T11458",
+          "url": "https://openalex.org/W4399376062",
+          "same_sentence": true,
+          "matching_sentences": [
+            "A Joint Communication and Computation Design for Distributed RIS-Assisted Probabilistic Semantic Communication in IIoT",
+            "In this article, the problem of spectral-efficient communication and computation resource allocation for distributed reconfigurable intelligent surfaces (RISs) assisted probabilistic semantic communication (PSC) in IIoT is investigated."
+          ]
+        },
+        {
+          "id": "W4399768123",
+          "year": 2024,
+          "title": "Multiple Access Techniques for Intelligent and Multifunctional 6G: Tutorial, Survey, and Outlook",
+          "abstract": "Multiple access (MA) is a crucial part of any wireless system and refers to techniques that make use of the resource dimensions (e.g., time, frequency, power, antenna, code, and message) to serve multiple users/devices/machines/ services, ideally in the most efficient way. Given the increasing need of multifunctional wireless networks for integrated communications, sensing, localization, and computing, coupled with the surge of machine learning (ML)/artificial intelligence (AI) in wireless networks, MA techniques are expected to experience a paradigm shift in 6G and beyond. In this article, we provide a tutorial, survey, and outlook on past, emerging, and future MA techniques and pay particular attention to how wireless network intelligence and multifunctionality will lead to a rethinking of those techniques. This article starts with an overview of orthogonal, physical-layer multicasting, space domain, power domain (PD), rate-splitting, code-domain MAs, MAs in other domains, and random access (RA), and highlights the importance of conducting research in universal MA (UMA) to shrink instead of grow the knowledge tree of MA schemes by providing a unified understanding of MA schemes across all resource dimensions. It then jumps into rethinking MA schemes in the era of wireless network intelligence, covering AI for MA such as AI-empowered resource allocation, optimization, channel estimation, and receiver designs, for different MA schemes, and MA for AI such as federated learning (FL)/edge intelligence and over-the-air computation (AirComp). We then discuss MA for network multifunctionality and the interplay between MA and integrated sensing, localization, and communications, covering MA for joint sensing and communications, multimodal sensing-aided communications, multimodal sensing and digital twin-assisted communications, and communication-aided sensing/localization systems. We finish with studying MA for emerging intelligent applications such as semantic communications (SeComs), virtual reality (VR), and smart radio and reconfigurable intelligent surfaces (RISs), before presenting a roadmap toward 6G standardization. Throughout the text, we also point out numerous directions that are promising for future research.",
+          "corpus_topic": "T11458",
+          "url": "https://openalex.org/W4399768123",
+          "same_sentence": true,
+          "matching_sentences": [
+            "We finish with studying MA for emerging intelligent applications such as semantic communications (SeComs), virtual reality (VR), and smart radio and reconfigurable intelligent surfaces (RISs), before presenting a roadmap toward 6G standardization."
+          ]
+        },
+        {
+          "id": "W4401113937",
+          "year": 2024,
+          "title": "Joint Active and Passive Beamforming for RIS-Aided Semantic Communication",
+          "abstract": "Reconfigurableintelligent surface (RIS) is a promising technology to enhance the performance of the semantic communication system. Despite its great potential, the performance gain of integrating RIS into semantic communications is not fully exploited. This is mainly because the design objective of the physical layer does not match with that of the learning-based codecs. In this paper, we introduce a unified design framework that aligns the learning and communication objectives based on the Infomax principle. In this framework, the learning (feature encoding and classification) and communication (joint active and passive beamforming) modules are separately designed to reduce complexity. We further develop a block coordinate descent (BCD) algorithm to solve the joint beamforming problem. We conducted the classification task on the CIFAR-10 dataset. Simulation results demonstrate that the proposed method achieves superior classification accuracy compared to the benchmarks.",
+          "corpus_topic": "T11458",
+          "url": "https://openalex.org/W4401113937",
+          "same_sentence": true,
+          "matching_sentences": [
+            "Joint Active and Passive Beamforming for RIS-Aided Semantic Communication",
+            "Reconfigurableintelligent surface (RIS) is a promising technology to enhance the performance of the semantic communication system.",
+            "Despite its great potential, the performance gain of integrating RIS into semantic communications is not fully exploited."
+          ]
+        },
+        {
+          "id": "W4402125722",
+          "year": 2024,
+          "title": "STAR-RIS Assisted Information Transmission Based on Fairness in Semantic Communication Systems",
+          "abstract": "Semantic communication (SC) is one of the promising solutions for future wireless communications due to its superior transmission efficiency. However, the semantic information cannot be transmitted accurately under noisy channels by the existing methods. For this reason, we propose a fairness-based transmission strategy for STAR-RIS assisted SC systems. On this basis, we investigate two operating protocols of STAR-RIS, energy splitting (ES) and mode switching (MS). More specifically, we maximize the minimum signal-to-noise ratio (SNR) of the users by jointly optimizing the active beamforming and the passive beamforming under the constraint of limited power at the base station (BS). To tackle this max-min optimization problem, for ES, we develop a double-loop iterative algorithm by using the successive convex approximation (SCA) and penalty function methods. For MS protocol, we further add an additional penalty in the objective function to address the optimization problem. Moreover, we rigorously prove that the proposed algorithm can converge to a locally optimal solution. At last, we conduct various experiments to verify the performance of the proposed algorithms. Simulation experiments demonstrate that our algorithm outperforms other benchmark methods in fairness and semantic similarity.",
+          "corpus_topic": "T11458",
+          "url": "https://openalex.org/W4402125722",
+          "same_sentence": true,
+          "matching_sentences": [
+            "STAR-RIS Assisted Information Transmission Based on Fairness in Semantic Communication Systems"
+          ]
+        },
+        {
+          "id": "W4404520586",
+          "year": 2024,
+          "title": "IRS-Enhanced Secure Semantic Communication Networks: Cross-Layer and Context-Awared Resource Allocation",
+          "abstract": "Learning-task oriented semantic communication is pivotal in optimizing transmission efficiency by extracting and conveying essential semantics tailored to the specific tasks, such as image reconstruction and classification. Nevertheless, the challenge of eavesdropping poses a formidable threat to semantic privacy due to open nature of wireless communications. In this paper, intelligent reflective surface (IRS)-enhanced secure semantic communication (IRS-SSC) is proposed to guarantee the physical layer security from a task-oriented semantic perspective. Specifically, a multi-layer codebook is exploited to discretize continuous semantic features and describe semantics with different numbers of bits, thereby meeting the need for hierarchical semantic representation and further enhancing the transmission efficiency. Novel semantic security metrics, i.e., secure semantic rate (S-SR) and secure semantic spectrum efficiency (S-SSE), are defined to map the task-oriented security requirements at the application layer into the physical layer. To achieve artificial intelligence (AI)-native secure communication, we propose a noise disturbance enhanced hybrid deep reinforcement learning (NdeHDRL)-based resource allocation scheme. This scheme dynamically maximizes the S-SSE by jointly optimizing the bits for semantic representations, reflective coefficients of the IRS, and the subchannel assignment. Moreover, we propose a novel semantic context awared state space (SCA-SS) to fusion the high-dimensional semantic space and the observable system state space, which enables the agent to perceive semantic context and solves the dimensional catastrophe problem. Simulation results demonstrate the efficiency of our proposed schemes in both enhancing the security performance and the S-SSE compared to several benchmark schemes.",
+          "corpus_topic": "T11458",
+          "url": "https://openalex.org/W4404520586",
+          "same_sentence": true,
+          "matching_sentences": [
+            "IRS-Enhanced Secure Semantic Communication Networks: Cross-Layer and Context-Awared Resource Allocation",
+            "In this paper, intelligent reflective surface (IRS)-enhanced secure semantic communication (IRS-SSC) is proposed to guarantee the physical layer security from a task-oriented semantic perspective."
+          ]
+        },
+        {
+          "id": "W4408016768",
+          "year": 2025,
+          "title": "RIS-Aided Integrated Sensing and Computing Communication: Frontier Advances and Prospects",
+          "abstract": "With the rise of a new wave of technological and industrial revolutions, integration scenarios based on the convergence of communication, sensing, and computing are driving the innovative applications and rapid expansion of wireless communication networks and their associated vertical industries. As a means of lossless signal reflection, reconfigurable intelligent surfaces (RISs) define a new wireless transmission paradigm with its exceptional channel control capabilities. In particular, RIS-assisted semantic communication and integrated communication-sensing systems enable multi-dimensional, in-depth applications, gradually becoming a dominant trend in sixth-generation (6G) intelligent communication and sensing technologies. This article focuses on the technological advantages of RIS in current integrated scenarios and its application prospects in future communication networks. It introduces cutting-edge research advancements and forecasts in RIS-assisted communication, sensing, and computing integration, highlighting security conflict avoidance methods for sensitive information scenarios, joint optimization methods for RIS-based multimodal information fusion, and intelligent algorithm adaptation mechanisms for RIS-assisted communication-sensing systems. Furthermore, the article provides the latest research support and innovative insights into the cross-dimensional information interaction mechanisms within RIS-assisted integrated information networks and scenarios, addressing current challenges and offering future outlooks.",
+          "corpus_topic": "T11458",
+          "url": "https://openalex.org/W4408016768",
+          "same_sentence": true,
+          "matching_sentences": [
+            "In particular, RIS-assisted semantic communication and integrated communication-sensing systems enable multi-dimensional, in-depth applications, gradually becoming a dominant trend in sixth-generation (6G) intelligent communication and sensing technologies."
+          ]
+        },
+        {
+          "id": "W4410343020",
+          "year": 2025,
+          "title": "Over-the-Air ODE-Inspired Neural Network for Dual Task-Oriented Semantic Communications",
+          "abstract": "Analog machine-learning hardware platforms promise greater speed and energy efficiency than their digital counterparts. Specifically, over-the-air analog computation allows offloading computation to the wireless propagation through carefully constructed transmitted signals. In addition, reconfigurable intelligent surface (RIS) is emerging as a promising solution for next-generation wireless networks, offering the ability to tailor the communication environment. Leveraging the advantages of RIS, we design and implement the ordinary differential equation (ODE) neural network using over-the-air computation (AirComp) and demonstrate its effectiveness for dual tasks. We engineer the ambient wireless propagation environment through distributed RISs to create an architecture termed the over-the-air ordinary differential equation (Air-ODE) network. Unlike the conventional digital ODE-inspired neural network, the Air-ODE block utilizes the physics of wave reflection and the reconfigurable phase shifts of RISs to implement an ODE block in the analog domain, enhancing spectrum efficiency. Moreover, the advantages of Air-ODE are demonstrated in a deep learning-based semantic communication (DeepSC) system by extracting effective semantic information to reduce the data transmission load, while achieving the dual functions of image reconstruction and semantic tagging simultaneously at the receiver. Simulation results show that the analog Air-ODE network can achieve similar performance to the digital ODE-inspired network. Specifically, for the image reconstruction and semantic tagging task, compared with the analog network without the Air-ODE block, the Air-ODE block can achieve around 2 times gain in both reconstruction quality and tagging accuracy.",
+          "corpus_topic": "T11458",
+          "url": "https://openalex.org/W4410343020",
+          "same_sentence": false,
+          "matching_sentences": []
+        },
+        {
+          "id": "W4413156513",
+          "year": 2025,
+          "title": "RIS-Enhanced Semantic-Aware Sensing, Communication, Computation, and Control for Internet of Things",
+          "abstract": "The joint design of sensing, communication, computing, and control (SC3) is crucial for supporting environment-aware Industrial Internet of Things (IIoT) applications. Considering the uncontrollable wireless propagation environments and limited spectrum resources, wireless communication performance often becomes the primary design bottleneck for such an integrated system. To address this challenge, this paper presents a design framework for reconfigurable intelligent surface (RIS)-enhanced semantic-aware SC3networks, where RIS and semantic communication technologies are employed to improve wireless communication efficiency. To facilitate real-time closed-loop control, we further formulate a weighted sum execution latency minimization problem, while imposing constraints on maximum execution latency and energy consumption of individual IoT device, as well as minimum information entropy to meet specific control requirements measured by linear quadratic regulator cost. In addition, the design framework aims at optimizing bandwidth allocation, RIS phase shift matrix, time scheduling, transmit power, and CPU-cycle frequency for IoT devices and the base station (BS). To handle the coupled multi-dimensional optimization variables, the block coordinate descent method is utilized to decompose the formulated problem into more tractable subproblems, which are then solved using a penalty-function-based approach and geometric programming technique. Simulation results demonstrate the performance advantages achieved by our proposed method compared to several benchmark approaches. Additionally, we explore the impact of various parameters on SC3systems, offering deeper insights and meaningful research observations.",
+          "corpus_topic": "T11458",
+          "url": "https://openalex.org/W4413156513",
+          "same_sentence": true,
+          "matching_sentences": [
+            "To address this challenge, this paper presents a design framework for reconfigurable intelligent surface (RIS)-enhanced semantic-aware SC3networks, where RIS and semantic communication technologies are employed to improve wireless communication efficiency."
+          ]
+        },
+        {
+          "id": "W4413436743",
+          "year": 2025,
+          "title": "Trade-off of cognition and semantic communication for UAV-IRS enhanced intelligent networks",
+          "abstract": "This paper investigates the trade-off between cognition and semantic communication in a wideband cognitive radio (CR) semantic communication system, where an intelligent reflecting surface (IRS) mounted on an unmanned aerial vehicle (UAV) enhances spectrum sharing through spectrum sensing. In this system, the cognitive base station transmits semantic symbols to users over available spectrum resources, with system performance closely tied to the quality of semantic information delivery. The UAV-IRS integration dynamically improves channel conditions during both sensing and transmission phases, facilitating the stable and efficient delivery of semantic content. However, combining spectrum sensing and dynamic decision-making with the high-throughput, low-latency requirements of modern semantic communication systems remains a challenging task. To improve the efficiency of semantic transmission and optimize the resource allocation between cognition and communication, this paper proposes a joint optimization framework tailored for semantic-aware communication. The system jointly optimizes sensing time, UAV trajectories, beamforming, IRS reflection coefficients, and subcarrier allocation to maximize the overall semantic transmission rate, thereby supporting robust and efficient semantic communication under spectrum-constrained environments. Given the non-convex nature of the optimization problem, we employ a combined D3QN-DDPG algorithm. This hybrid approach leverages the strengths of both Q-learning and DDPG, enabling efficient handling of the complex, high-dimensional state and action spaces. Simulation results show that the proposed joint optimization method effectively balances cognition and communication performance in the UAV-IRS enhanced wideband CR system. Moreover, compared to the baseline scheme, the proposed approach achieves significant improvements in both system capacity and communication rate, demonstrating the effectiveness of the optimization strategy in practical deployment scenarios.",
+          "corpus_topic": "T11458",
+          "url": "https://openalex.org/W4413436743",
+          "same_sentence": true,
+          "matching_sentences": [
+            "Trade-off of cognition and semantic communication for UAV-IRS enhanced intelligent networks",
+            "This paper investigates the trade-off between cognition and semantic communication in a wideband cognitive radio (CR) semantic communication system, where an intelligent reflecting surface (IRS) mounted on an unmanned aerial vehicle (UAV) enhances spectrum sharing through spectrum sensing.",
+            "The system jointly optimizes sensing time, UAV trajectories, beamforming, IRS reflection coefficients, and subcarrier allocation to maximize the overall semantic transmission rate, thereby supporting robust and efficient semantic communication under spectrum-constrained environments."
+          ]
+        },
+        {
+          "id": "W4414600124",
+          "year": 2025,
+          "title": "A comprehensive review of AI-native 6G: integrating semantic communications, reconfigurable intelligent surfaces, and edge intelligence for next-generation connectivity",
+          "abstract": "This review explores the evolving vision of sixth-generation (6G) networks as a paradigm shift from conventional data-centric communication to intelligence-native architectures, where meaning, context, and adaptive decision-making are central. The convergence of semantic communication, reconfigurable intelligent surfaces (RIS), and edge intelligence enables context-aware, low-latency, and resilient wireless systems. Semantic encoding prioritizes task-relevant information to reduce communication redundancy; RIS dynamically controls the wireless propagation environment to enhance energy-efficiency and coverage; and edge intelligence supports decentralized, AI-driven inference closer to end users. Together, these technologies reframe traditional quality of service (QoS) metrics, moving beyond throughput and latency toward intent-driven and context-aware service delivery. This paper presents a structured analysis of their technical foundations, integration strategies, and mutual synergies. It also highlights open challenges such as joint semantic-environment modelling, cross-layer orchestration, and secure, trustworthy deployment of distributed AI at the network edge. Looking ahead, the review outlines promising directions including quantum-aware semantic channels, bio-inspired cognition for network adaptation, intelligent metasurfaces with embedded AI, and integrated space-air-ground-sea (SAGS) architectures. These advances suggest that 6G is not merely a generational upgrade but a foundational framework for future intelligent infrastructures capable of reasoning, learning, and responding autonomously in real time.",
+          "corpus_topic": "T11458",
+          "url": "https://openalex.org/W4414600124",
+          "same_sentence": true,
+          "matching_sentences": [
+            "A comprehensive review of AI-native 6G: integrating semantic communications, reconfigurable intelligent surfaces, and edge intelligence for next-generation connectivity",
+            "The convergence of semantic communication, reconfigurable intelligent surfaces (RIS), and edge intelligence enables context-aware, low-latency, and resilient wireless systems."
+          ]
+        },
+        {
+          "id": "W4414693481",
+          "year": 2025,
+          "title": "RIS-Assisted Semantic Communication for Real-Time 3-D Reconstruction via Gaussian Splatting",
+          "abstract": "Recently, with the advancement of technologies such as virtual reality and the metaverse, remote 3D reconstruction has gained increasing attention. However, achieving fast and high-quality 3D reconstruction in complex communication environments remains a major challenge. To address this, we propose R-SVRSC, a semantic communication system for single-view 3D reconstruction based on 3D Gaussian Splatting (3D GS). Specifically, the transmitter extracts and transmits semantic information from a single image, instead of transmitting complex 3D data. At the receiver, a Semantic-to-Gaussian Mapper (SGM) directly maps the received deep semantic features into 3D Gaussians, which are then rapidly rendered using a Gaussian rasterizer. Furthermore, to combat the performance degradation caused by multipath fading and channel instability, we introduce a RIS-assisted enhancement to the proposed semantic communication system. A deep learning (DL)-based RIS phase shift prediction module is integrated into the transmitter and jointly trained with the entire system in an end-to-end manner, enabling intelligent reconstruction of the wireless channel. Experimental results show that the proposed system achieves efficient rendering and consistently high-quality 3D reconstruction under low signal-to-noise ratio (SNR) conditions across various real-world channel scenarios.",
+          "corpus_topic": "T11458",
+          "url": "https://openalex.org/W4414693481",
+          "same_sentence": true,
+          "matching_sentences": [
+            "RIS-Assisted Semantic Communication for Real-Time 3-D Reconstruction via Gaussian Splatting",
+            "Furthermore, to combat the performance degradation caused by multipath fading and channel instability, we introduce a RIS-assisted enhancement to the proposed semantic communication system."
+          ]
+        },
+        {
+          "id": "W4415070027",
+          "year": 2025,
+          "title": "An experimental information-theoretic framework for cognitive semantic communication: A rate–distortion–relevance study over RIS-enabled wireless links",
+          "abstract": "This paper introduces an experimental framework for cognitive semantic communication over Reconfigurable Intelligent Surface (RIS)-enabled wireless links, developed under an extended rate–distortion-relevance (RDR) model. Unlike traditional systems that prioritise bit-level fidelity, our framework emphasises semantic preservation and energy efficiency under channel impairments. Monte Carlo experiments (300 trials per configuration) show that RIS significantly enhances semantic performance, achieving up to 93% accuracy at -10 dB compared to 15% without RIS, with improvements confirmed by statistical significance testing. The combined RIS-semantic approach maintains near-perfect performance under moderate impairments, while conventional systems struggle to exceed 84%. All code and validation data are publicly available, providing a reproducible, statistically rigorous foundation for future 6G testbeds where semantic relevance is jointly optimised with physical-layer constraints.",
+          "corpus_topic": "T11458",
+          "url": "https://openalex.org/W4415070027",
+          "same_sentence": true,
+          "matching_sentences": [
+            "An experimental information-theoretic framework for cognitive semantic communication: A rate–distortion–relevance study over RIS-enabled wireless links",
+            "This paper introduces an experimental framework for cognitive semantic communication over Reconfigurable Intelligent Surface (RIS)-enabled wireless links, developed under an extended rate–distortion-relevance (RDR) model."
+          ]
+        },
+        {
+          "id": "W4415706968",
+          "year": 2025,
+          "title": "Cooperative NOMA Meets Emerging Technologies: A Survey for Next-Generation Wireless Networks",
+          "abstract": "The emerging demands of sixth-generation wireless networks, such as ultra-connectivity, native intelligence, and cross-domain convergence, are bringing renewed focus to cooperative non-orthogonal multiple access (C-NOMA) as a fundamental enabler of scalable, efficient, and intelligent communication systems. C-NOMA builds on the core benefits of NOMA by leveraging user cooperation and relay strategies to enhance spectral efficiency, coverage, and energy performance. This article presents a comprehensive and forward-looking survey on the integration of C-NOMA with key enabling technologies, including radio frequency energy harvesting, cognitive radio networks, reconfigurable intelligent surfaces, space-air-ground integrated networks, and integrated sensing and communication-assisted semantic communication. Foundational principles and relaying protocols are first introduced to establish the technical relevance of C-NOMA. Then, a focused investigation is conducted into protocol-level synergies, architectural models, and deployment strategies across these technologies. Beyond integration, this article emphasizes the orchestration of C-NOMA across future application domains such as digital twins, extended reality, and e-health. In addition, it provides an extensive and in-depth review of recent literature, categorized by relaying schemes, system models, performance metrics, and optimization paradigms, including model-based, heuristic, and AI-driven approaches. Finally, open challenges and future research directions are outlined, spanning standardization, security, and cross-layer design, positioning C-NOMA as a key pillar of intelligent next-generation network architectures.",
+          "corpus_topic": "T11458",
+          "url": "https://openalex.org/W4415706968",
+          "same_sentence": true,
+          "matching_sentences": [
+            "This article presents a comprehensive and forward-looking survey on the integration of C-NOMA with key enabling technologies, including radio frequency energy harvesting, cognitive radio networks, reconfigurable intelligent surfaces, space-air-ground integrated networks, and integrated sensing and communication-assisted semantic communication."
+          ]
+        },
+        {
+          "id": "W4416411439",
+          "year": 2025,
+          "title": "6G-Enabled Internet of Everything (IoE) Architecture: Integrating Humans, Devices, and Machines through Intelligent Connectivity",
+          "abstract": "The forthcoming sixth generation (6G) of wireless communication is expected to revolutionize connectivity by integrating humans, devices, machines, and the physical environment into a unified Internet of Everything (IoE) ecosystem. Unlike 5G, which focuses primarily on high-speed connectivity, 6G will embed artificial intelligence (AI), edge computing, and reconfigurable intelligent surfaces (RIS) to achieve intelligent, adaptive, and context-aware communication. This paper presents a conceptual 6G-enabled IoE architecture that supports ubiquitous sensing, intelligent decision-making, and semantic communication. The proposed framework integrates terahertz (THz) communication, AI-driven edge intelligence, and blockchain-based security to enable seamless human–machine collaboration with ultra-low latency and massive device connectivity. The study also highlights key challenges, potential applications, and open research issues toward realizing an intelligent, human-centric 6G-IoE ecosystem.",
+          "corpus_topic": "T11458",
+          "url": "https://openalex.org/W4416411439",
+          "same_sentence": false,
+          "matching_sentences": []
+        },
+        {
+          "id": "W4417130915",
+          "year": 2025,
+          "title": "A Survey on GenAI-Driven Digital Twins: Toward Intelligent 6G Networks and Metaverse Systems",
+          "abstract": "Sixth-Generation (6G) networks aim to deliver unprecedented network performance by facilitating intelligent, ultra-low-latency, and massively connected applications that seamlessly integrate the physical and digital domains through context-aware operation. These applications work across physical and digital environments. Within this broader shift, digital twins (DTs) have demonstrated notable improvements in overall network performance by creating high-fidelity digital counterparts of physical 6G systems. These DTs give researchers and operators a way to view network behavior as it evolves, to forecast likely performance patterns, and – crucially – to adjust key processes such as beamforming, resource allocation, and interference management. Even so, the value of DT-based optimization is limited by several practical factors. Their effectiveness depends a great deal on access to reliable and sufficiently rich data, and the inherent complexity of 6G environments often makes accurate modeling and efficient resource coordination challenging. This paper examines how a range of generative artificial intelligence (GenAI) models can be used alongside DTs to strengthen resource allocation and improve security in 6G networks. It also sets out a GenAI-enabled DT framework for various 6G-enabling applications, highlighting the potential roles of different GenAI models in supporting semantic communications, the metaverse, integrated sensing and communication (ISAC), AI-generated content (AIGC), and reconfigurable intelligent surfaces (RIS). This paper concludes by drawing attention to emerging conceptual frameworks for DT–GenAI integration. It notes several research challenges that have yet to be resolved, and outlines future directions for deploying GenAI-augmented DTs to achieve intelligent, adaptive, and resilient 6G networks.",
+          "corpus_topic": "T11458",
+          "url": "https://openalex.org/W4417130915",
+          "same_sentence": true,
+          "matching_sentences": [
+            "It also sets out a GenAI-enabled DT framework for various 6G-enabling applications, highlighting the potential roles of different GenAI models in supporting semantic communications, the metaverse, integrated sensing and communication (ISAC), AI-generated content (AIGC), and reconfigurable intelligent surfaces (RIS)."
+          ]
+        },
+        {
+          "id": "W7117707149",
+          "year": 2025,
+          "title": "Intelligent Semantic Communication Scheme Integrating ISAC for Low-Altitude Intelligent Networks",
+          "abstract": "Semantic communication technology conserves spectrum resources, while unmanned aerial vehicle (UAV)-mounted reconfigurable intelligent surfaces (RIS), a key component of the low-altitude intelligent networks, enhance communication flexibility. Combining these technologies improves wireless performance. However, due to the openness of wireless channels, high-quality communication links are vulnerable to eavesdropping, which compromises system security. Additionally, maritime communication faces challenges such as dynamic channel variations, and high-altitude UAVs struggle to locate sea surface users and eavesdroppers. To address these issues, we propose a secure UAV-RIS-assisted communication scheme that integrates semantic communication, and integrated sensing and communications (ISAC). This scheme maximizes the secrecy semantic rate, reduces communication and computation energy consumption, and ensures constraints on sensing spectral efficiency and semantic accuracy. We jointly optimize UAV-RIS trajectories, RIS phase shifts, spectrum allocation, and the average number of semantic symbols to enhance security under eavesdropping attacks. We propose an approach that integrates semantic communication, the multi-agent softmax deep double deterministic policy gradient, and the multi-agent dueling deep Q-network (S-MA-SD5), effectively supports UAV-RIS-assisted communication in maritime environments. Performance evaluations reveal that the proposed method exceeds existing methods, achieving higher security semantic rates and lower energy consumption, thereby significantly enhancing security and efficiency in the low-altitude intelligent maritime networks.",
+          "corpus_topic": "T11458",
+          "url": "https://openalex.org/W7117707149",
+          "same_sentence": true,
+          "matching_sentences": [
+            "Semantic communication technology conserves spectrum resources, while unmanned aerial vehicle (UAV)-mounted reconfigurable intelligent surfaces (RIS), a key component of the low-altitude intelligent networks, enhance communication flexibility.",
+            "To address these issues, we propose a secure UAV-RIS-assisted communication scheme that integrates semantic communication, and integrated sensing and communications (ISAC).",
+            "We propose an approach that integrates semantic communication, the multi-agent softmax deep double deterministic policy gradient, and the multi-agent dueling deep Q-network (S-MA-SD5), effectively supports UAV-RIS-assisted communication in maritime environments."
+          ]
+        },
+        {
+          "id": "W7128288424",
+          "year": 2025,
+          "title": "Research Overview of Reconfigurable Intelligent Surface Enabled Semantic Communication Systems",
+          "abstract": "Objective The proliferation of sixth-Generation (6G) wireless network technologies has led to an exponential demand for intelligent devices, such as autonomous transportation, environmental monitoring, and consumer robotics. These applications will generate vast amounts of data, reaching zetta-bytes in scale. Furthermore, they require support for massive connectivity over limited spectrum resources, and low latency, presenting critical challenges to traditional source-channel coding methods. Therefore, the 6G architecture is shifting from a traditional framework focused on high transmission rates to a novel paradigm centered on the intelligent interconnection of all things. Semantic Communication (SemCom) is considered an extension of the Shannon communication paradigm, aiming to extract the meaning from data and filter out unnecessary, irrelevant, or unessential information. As a core paradigm in 6G, SemCom enhances transmission accuracy and spectral efficiency, optimizing service quality. Despite its significant potential, challenges remain in implementing SemCom systems. Reconfigurable Intelligent Surfaces (RIS) are seen as key enablers for 6G networks. RIS can be dynamically deployed in wireless environments to manipulate electromagnetic wave characteristics (such as frequency, phase, and polarization) via programmable reflection and refraction, reshaping wireless channels to amplify signal strength, extend coverage, and optimize performance. Integrating RIS into SemCom systems helps address limitations like coverage voids while enhancing the precision and efficiency of semantic information delivery. This paper proposes an RIS-enabled SemCom framework, with numerical simulations validating its effectiveness in improving system accuracy and robustness. Methods This paper integrates RIS into the SemCom system. The transmitted signal reaches the receiver through both the direct link and the RIS-reflected link, mitigating communication interruptions caused by obstructions. Additionally, the Bilingual Evaluation Understudy (BLEU) metric is used to evaluate performance. Simulations compare RIS-enhanced channels with conventional channels (e.g., AWGN and Rayleigh), demonstrating the performance gain of RIS in SemCom systems. Results and Discussions A positive correlation is observed between Signal-To-Noise Ratio (SNR) increases and improvements in the BLEU score, where higher BLEU scores indicate better text reconstruction fidelity to the source content, reflecting enhanced semantic accuracy and communication quality (Fig. 4). Under RIS-enhanced channel conditions, SemCom systems not only show higher BLEU scores but also exhibit greater stability, with reduced sensitivity to SNR fluctuations. This validates the advantages of RIS channels in semantic information recovery. The performance gap between RIS and conventional channels widens significantly under low SNR conditions, suggesting that RIS-enabled systems maintain robust communication quality and semantic fidelity even with signal degradation, highlighting their stronger practical competitiveness. Additionally, the comparative analysis shows performance differences across N-gram models (Figs. 4(a) and (b)). Practical implementations, therefore, require model selection based on computational constraints and task requirements, with potential for exploring higher-order N-gram architectures. Conclusions This paper systematically examines the evolution of SemCom and the theoretical foundations of RIS. SemCom, aimed at overcoming the bandwidth limitations of traditional systems and enabling natural human-machine interactions, has shown transformative potential across various domains. At the same time, the paper highlights RIS’s advantages in improving wireless system performance and its potential integration with SemCom paradigms. A novel RIS-enabled SemCom architecture is proposed, with experimental validation confirming its effectiveness in enhancing information recovery accuracy. Additionally, the paper outlines future research directions for RIS-enhanced SemCom, urging the research community to address emerging challenges. Prospects Current research on RIS-enabled SemCom is still in its early stages, primarily focusing on resource allocation, performance enhancement, and architectural design. However, it faces fundamental challenges, such as the lack of Shannon-like theoretical foundations and vulnerabilities in knowledge base synchronization and updating. Three critical challenges emerge: (1) Cross-modal semantic fusion architecture, which requires adaptive frameworks to support diverse 6G services beyond single-modality paradigms; (2) Dynamic knowledge base optimization, requiring efficient update mechanisms to balance semantic consistency with computational and communication overhead; (3) Semantic-aware security protocols, which must incorporate hybrid defenses against AI-specific attacks (e.g., adversarial perturbations) and RIS-enabled channel manipulation threats.",
+          "corpus_topic": "T11458",
+          "url": "https://openalex.org/W7128288424",
+          "same_sentence": true,
+          "matching_sentences": [
+            "Research Overview of Reconfigurable Intelligent Surface Enabled Semantic Communication Systems"
+          ]
+        }
+      ],
+      "prior_count": 0,
+      "window_count": 26,
+      "same_sentence_count": 23
+    },
+    {
+      "pair": [
+        "age of information",
+        "digital twin"
+      ],
+      "prior_records": [],
+      "window_records": [
+        {
+          "id": "W4386275873",
+          "year": 2023,
+          "title": "Ultra-Low AoI Digital Twin-Assisted Resource Allocation for Multi-Mode Power IoT in Distribution Grid Energy Management",
+          "abstract": "Age of information (AoI) is an important metric of information timeliness, which determines digital twin (DT) consistency and energy management precision. However, AoI guarantee in the time-averaged sense is unreliable to avoid the occurrence of extreme event. In this paper, we propose a novel information timeliness metric named ultra-low AoI (ULAoI). Compared with AoI, ULAoI further considers the occurrence of extreme event and higher-order statistical characteristics of excess AoI value. Multi-dimensional resources of power internet of things (PIoT) are jointly allocated to achieve ULAoI guarantee from the perspective of sensing-communication-control integration. ULAoI-DT-Prioritized deep Q network (DQN) is proposed to achieve coordinated resource allocation by approximating unobservable information with the assistance of ULAoI-DT, and preventing DQN training from using samples with large AoI based on ULAoI-induced priority. Simulation results demonstrate the superior performance of the proposed algorithm in global loss function, ULAoI guarantee, and energy management optimality.",
+          "corpus_topic": "T13553",
+          "url": "https://openalex.org/W4386275873",
+          "same_sentence": true,
+          "matching_sentences": [
+            "Ultra-Low AoI Digital Twin-Assisted Resource Allocation for Multi-Mode Power IoT in Distribution Grid Energy Management",
+            "Age of information (AoI) is an important metric of information timeliness, which determines digital twin (DT) consistency and energy management precision."
+          ]
+        },
+        {
+          "id": "W4386869667",
+          "year": 2023,
+          "title": "Mechanism Design for Semantic Communication in UAV-Assisted Metaverse: A Combinatorial Auction Approach",
+          "abstract": "Metaverse enables users to experience a virtual space that resembles the real world. In the Metaverse, virtual service providers (VSPs) maintain digital twins (DTs) of real-world entities to offer innovative services such as virtual conferences and tourism. However, to provide a realistic experience, VSPs need to collect up-to-date and relevant data, which is latency-sensitive and resource-intensive, from edge devices such as unmanned aerial vehicles (UAVs). To address this challenge, we propose a semantic communication framework that leverages extraction and trading of scene graphs to reduce communication costs and motivate data transfer for Metaverse services. In the framework, we propose a semantic communication system where data for building DTs is encoded as semantic information, such as scene graphs. VSPs can use these graphs to build or update their DTs. To facilitate data trading between VSPs and edge nodes, we introduce a combinatorial auction-based incentive mechanism where we model the valuation of semantic data based on relatedness, freshness, and semantic values. We measure the relatedness based on the similarity between targeted objects of VSPs and the objects present in the real-world data. We use the age of information (AoI) to quantify data freshness and evaluate the semantic value using the information richness of the scene graphs. Simulation results show that our system can maintain the model's mean recall performance using only 12.5% of features during transmission. Our mechanism increases the average update frequency effectively. The theoretical analysis proves that the proposed mechanism guarantees the desired properties of individual rationality and incentive compatibility.",
+          "corpus_topic": "T13553",
+          "url": "https://openalex.org/W4386869667",
+          "same_sentence": false,
+          "matching_sentences": []
+        },
+        {
+          "id": "W4387831770",
+          "year": 2023,
+          "title": "AoI-Aware User Service Satisfaction Enhancement in Digital Twin-Empowered Edge Computing",
+          "abstract": "The emerging digital twin technique enhances the network management efficiency and provides comprehensive insights on network performance, through mapping physical objects to their digital twins. The user satisfaction on digital twin-enabled service relies on the freshness of digital twin data, which is measured by the Age of Information (AoI). Due to long service delays, the use of the remote cloud for delay-sensitive service provisioning faces serious challenges. Mobile Edge Computing (MEC), as an ideal paradigm for delay-sensitive services, is able to realize real-time data communication between physical objects and their digital twins at the network edge. However, the mobility of physical objects and dynamics of user query arrivals make seamless service provisioning in MEC become challenging. In this paper, we investigate dynamic digital twin placements for improving user service satisfaction in MEC environments, by introducing a novel metric to measure user service satisfaction based on the AoI concept and formulating two user service satisfaction enhancement problems: the static and dynamic utility maximization problems under static and dynamic digital twin placement schemes. To this end, we first formulate an Integer Linear Programming (ILP) solution to the static utility maximization problem when the problem size is small; otherwise, we propose a performance-guaranteed approximation algorithm. We then propose an online algorithm with a provable competitive ratio for the dynamic utility maximization problem, by considering dynamic user query services. Finally, we evaluate the performance of the proposed algorithms via simulations. Simulation results demonstrate that the proposed algorithms outperform the comparison baseline algorithms, improving the algorithm performance by at least$10.7\\%$, compared to the baseline algorithms.",
+          "corpus_topic": "T10273",
+          "url": "https://openalex.org/W4387831770",
+          "same_sentence": true,
+          "matching_sentences": [
+            "AoI-Aware User Service Satisfaction Enhancement in Digital Twin-Empowered Edge Computing",
+            "The user satisfaction on digital twin-enabled service relies on the freshness of digital twin data, which is measured by the Age of Information (AoI).",
+            "In this paper, we investigate dynamic digital twin placements for improving user service satisfaction in MEC environments, by introducing a novel metric to measure user service satisfaction based on the AoI concept and formulating two user service satisfaction enhancement problems: the static and dynamic utility maximization problems under static and dynamic digital twin placement schemes."
+          ]
+        },
+        {
+          "id": "W4390204425",
+          "year": 2023,
+          "title": "A Fault-Tolerant Communication Algorithm for Age-of-Information Optimization in DITENs",
+          "abstract": "As an amalgamation of digital twin and edge computing, the digital twin edge networks (DITENs) have drawn much attention from industry and academia to bridge the divide between physical edge networks and digital systems. Meanwhile, the physical hardware and open-access wireless communication environments in edge networks raise significant challenges in timely information aggregation and real-time status updates for digital twins, especially in the presence of inherent failure and hostile jamming. In this paper, we investigate the fault-tolerant Age-of-Information (AoI) optimization problem for digital twin edge networks against the severe fault phenomena in wireless communications. In contrast to previous works that focus on single fault or individual jamming behavior, we propose a comprehensive communication failure model over thefnon-overlapping wireless sub-channels, wheref1out of thefsub-channels are inherently failed andf2out of thefsub-channels are jammed by adversaries. Then, based on the multi-channel communication failure model, we present a distributed fault-tolerant communication algorithm to minimize the expected average peak AoI in DITENs. Using an adaptive transmission strategy, we prove that the AoI optimization issue fornend devices can be resolved within Θ(n) time steps whenf1+f2f. Both theoretical analyses and empirical simulations are conducted to verify the fault-tolerance and efficiency of our proposed algorithm despite the communication failures.",
+          "corpus_topic": "T13553",
+          "url": "https://openalex.org/W4390204425",
+          "same_sentence": true,
+          "matching_sentences": [
+            "In this paper, we investigate the fault-tolerant Age-of-Information (AoI) optimization problem for digital twin edge networks against the severe fault phenomena in wireless communications."
+          ]
+        },
+        {
+          "id": "W4391216286",
+          "year": 2024,
+          "title": "Integration of 6G Signal Processing, Communication, and Computing Based on Information Timeliness-Aware Digital Twin",
+          "abstract": "6 G has emerged as a feasible solution to enable intelligent electric vehicle (EV) energy management. It can be further combined with digital twin (DT) to optimize resource management under unobservable information. However, the lack of reliable information timeliness guarantee increases DT inconsistency and undermines resource management optimality. To address this challenge, we investigate DT-empowered resource management from the perspective of age of information (AoI) optimization. We utilize AoI as an effective information timeliness metric to measure DT consistency, and construct an AoI-optimal DT (AoIo-DT) to assist resource management by providing more accurate state estimates. A joint optimization algorithm of signal processing, communication, and computing integration based on AoI-aware deep actor critic (DAC) with DT assistance is proposed to achieve balanced tradeoff between DT consistency and precision improvement of EV energy management. It further improves learning convergence and optimality of DAC by enforcing training with data samples of smaller AoI. Numerical results verify its performance gain in AoI minimization and EV energy management optimization.",
+          "corpus_topic": "T13553",
+          "url": "https://openalex.org/W4391216286",
+          "same_sentence": false,
+          "matching_sentences": []
+        },
+        {
+          "id": "W4392450883",
+          "year": 2024,
+          "title": "Joint Optimization of Vehicular Sensing and Vehicle Digital Twins Deployment for DT-Assisted IoVs",
+          "abstract": "Emerging Intelligent Transportation Systems (ITS) applications in the B5G/6G era have higher demands on real-time information in real traffic scenarios, and the current Internet of Vehicles (IoVs) can hardly support the operation of such applications. To realize the efficient operation of ITS applications, we integrate Digital Twin (DT) technology into IoVs and propose a framework of DT-assisted cloud-edge collaboration IoVs for intelligent transportation. DT synchronization requires vehicular sensing and data uploading, where the sensing capability and sensing policy of different vehicles affect the accuracy of DT, and the simultaneous sensing of neighboring vehicles creates data redundancy. The deployment strategy of Vehicle DTs (VDTs) at the network edge affects the real-time performance of DT. The mobility of vehicles, the low-latency requirements of DT, and the limited heterogeneous resources of edge servers pose great challenges to the deployment of VDTs. To address the above problems, we established the vehicular sensing model considering sensing quality, cost and redundancy. Then, A DT synchronization mechanism is designed and an improved Age of Information (AoI) metric is used to measure the freshness of the real vehicle state data received by the cloud during the DT synchronization process. We proposed a joint optimization problem of vehicular sensing and VDTs deployment to maximize the system Quality of Services (QoS), which is reflected through the vehicular sensing quality, AoI and system cost in DT synchronization process. We develop an algorithm based on Multi-Agent Deep Reinforcement Learning (MADRL) to solve this optimization problem, called DTSD-MAPPO. Numerical results show that the scheme reduces the system cost and improves the accuracy and real-time in DT synchronization.",
+          "corpus_topic": "T10273",
+          "url": "https://openalex.org/W4392450883",
+          "same_sentence": false,
+          "matching_sentences": []
+        },
+        {
+          "id": "W4396667043",
+          "year": 2024,
+          "title": "AoI-Aware, Digital Twin-Empowered IoT Query Services in Mobile Edge Computing",
+          "abstract": "The Mobile Edge Computing (MEC) paradigm gives impetus to the vigorous advancement of the Internet of Things (IoT), through provisioning low-latency computing services at network edges. The emerging digital twin technique has been explosively growing in the IoT community, which bridges the gap between physical objects and their digital representations in an MEC network, enabling real-time monitoring and analysis, simulations on the dynamics of systems, accurate predictions on behaviours of objects, and optimization on network resource allocation. In this paper, we consider AoI-aware query services in an MEC network empowered by digital twin technology for diverse IoT applications. We aim to maximize the weighted sum of the accumulative freshness of query results measured by the Age of Information (AoI) and the total query service delay of admitted requests. To this end, we first formulate a novel minimization problem that explores nontrivial trade-offs between the two conflicting optimization objectives: the freshness of query results and service delays, and we show the NP-hardness of the problem. Then, we propose an approximation algorithm with a provable approximation ratio for the problem, at the expense of bounded computing capacity violations. We also develop a heuristic for the problem without any capacity violations. We finally evaluate the performance of the proposed algorithms via simulations. The simulation results demonstrate that the proposed algorithms are promising, and outperform the comparison benchmarks.",
+          "corpus_topic": "T10273",
+          "url": "https://openalex.org/W4396667043",
+          "same_sentence": true,
+          "matching_sentences": [
+            "AoI-Aware, Digital Twin-Empowered IoT Query Services in Mobile Edge Computing",
+            "In this paper, we consider AoI-aware query services in an MEC network empowered by digital twin technology for diverse IoT applications."
+          ]
+        },
+        {
+          "id": "W4401069837",
+          "year": 2024,
+          "title": "Toward Industrial Metaverse: A High Fidelity Digital Twin for IIoT With Optimized Age-Accuracy Tradeoff",
+          "abstract": "Digital twins technology is a key pillar to realizing the vision of Industrial Metaverse and enabling Industry 5.0 where industries become more sustainable, resilient, and smart, while being human-centric. In this paper we aim at developing a high fidelity digital twin model consistent with its physical system for better informed decisions in terms of failure avoidance or performance enhancements. To enable this, we harness the capabilities of an unmanned aerial vehicle (UAV) to collect measurement data from Industrial Internet of Things devices that monitor various independent physical entities in a given industrial plant. Each device sends its readings to the UAV that in turn performs computations to determine the status of the physical entities. The UAV relays the resulting status details to the digital twin running at the edge of the network in a timely manner. For a high fidelity digital twin, the processed status has to be kept as close as possible to the actual status of the physical entities through ensuring high accuracy and synchronization. To do so, we introduce the age of digital twin metric based on the age of information concept to represent the degree of synchronization between the digital and physical twins then formulate the problem as a mixed integer non-convex program. Due to its complexity, we decompose the problem into two subproblems, convexify their constraints and optimize the UAV trajectory, device scheduling, wireless and computing resource allocation, and data collection. We run extensive simulations for various system parameters and demonstrate the resulting accuracy of the digital twin model while ensuring high synchronization. Simulation results corroborate the superiority of our proposed solution as compared to different baseline approaches.",
+          "corpus_topic": "T13553",
+          "url": "https://openalex.org/W4401069837",
+          "same_sentence": true,
+          "matching_sentences": [
+            "To do so, we introduce the age of digital twin metric based on the age of information concept to represent the degree of synchronization between the digital and physical twins then formulate the problem as a mixed integer non-convex program."
+          ]
+        },
+        {
+          "id": "W4401247251",
+          "year": 2024,
+          "title": "AoI-Aware Inference Services in Edge Computing via Digital Twin Network Slicing",
+          "abstract": "The advance of Digital Twin (DT) technology sheds light on seamless cyber-physical integration with the Industry 4.0 initiative. Through continuous synchronization with their physical objects, DTs can power inference service models for analysis, emulation, optimization, and prediction on physical objects. With the proliferation of DTs, Digital Twin Network (DTN) slicing is emerging as a new paradigm of service providers for differential quality of service provisioning, where each DTN is a virtual network that consists of a set of inference service models with source data from a group of DTs, and the inference service models provide users with differential quality of services. Mobile Edge Computing (MEC) as a new computing paradigm shifts the computing power towards the edge of core networks, which is appropriate for delay-sensitive inference services. In this paper we consider Age of Information (AoI)-aware inference service provisioning in an MEC network through DTN slicing requests, where the accuracy of inference services provided by each DTN slice is determined by the Expected Age of Information (EAoI) of its inference model. Specifically, we first introduce a novel AoI-aware inference service framework of DTN slicing requests. We then formulate the expected cost minimization problem by jointly placing DT and inference service model instances, and develop efficient algorithms for the problem, based on the proposed framework. We also consider dynamic DTN slicing request admissions where requests arrive one by one without the knowledge of future arrivals, for which we devise an online algorithm with a provable competitive ratio for dynamic request admissions, assuming that DTs of all objects have been placed already. Finally, we evaluate the performance of the proposed algorithms through simulations. Simulation results demonstrate that the proposed algorithms are promising, and the proposed online algorithm improves the number of admitted requests by more than 6% than its counterpart.",
+          "corpus_topic": "T10273",
+          "url": "https://openalex.org/W4401247251",
+          "same_sentence": true,
+          "matching_sentences": [
+            "AoI-Aware Inference Services in Edge Computing via Digital Twin Network Slicing"
+          ]
+        },
+        {
+          "id": "W4401379713",
+          "year": 2024,
+          "title": "DRL-Based Joint Resource Allocation and Platoon Control Optimization for UAV-Hosted Platoon Digital Twin",
+          "abstract": "Digital twin (DT)-empowered platoon can improve platoon management efficiency and driving safety. However, the resource allocation scheme of low-latency platoon DT (PDT) and the interactions with platoon control strategy are important issues in the study of PDTs. In this article, we study the resource allocation in the PDT network and the interaction mechanism between PDT and platoon control for an unmanned aerial vehicle (UAV)-hosted PDT. We introduce the Age of Information (AoI) metrics to characterize the freshness of the DTs. To explore the impact of the PDT resource allocation scheme on the platoon control strategy, we propose a joint optimization model for power resource allocation and platoon control. Specifically, the allocation of power resources affects the PDT’s AoI, and the high-latency PDT in turn affects the platoon control strategy. Our objective is minimize the weighted sum of the system’s average energy consumption and the PDT’s average peak AoI. To solve the problem, we first reformulate the power resource allocation problem over a period of time as a Markov decision process (MDP) model, and then propose the Dirichlet deep deterministic policy gradient (DDPG)-based power allocation (D3PGPA) method based on Dirichlet distribution and DDPG algorithm. The method can not only effectively explores the state space while satisfying the constraints of limited resources but also improve the stability of the algorithm. Numerical results show that the D3PGPA method can host a PDT with low AoI and improve the stability of the platoon. Besides, our proposed method performs stably and outperforms other benchmark methods.",
+          "corpus_topic": "T13553",
+          "url": "https://openalex.org/W4401379713",
+          "same_sentence": false,
+          "matching_sentences": []
+        },
+        {
+          "id": "W4401878812",
+          "year": 2024,
+          "title": "AoI-Aware Service Provisioning in Edge Computing for Digital Twin Network Slicing Requests",
+          "abstract": "Digital twins are poised to enter our lives with Industry 4.0. The Digital Twin Network (DTN) paradigm is projected to deliver upon the promise of efficient collaboration among digital twins to enable complicated and systematic services across many domains, through depicting an overall picture of a group of physical objects. To achieve timely data processing of digital twins, Mobile Edge Computing (MEC) shifts the computational power towards the network edge, and network slicing is well-suited to bundle heterogeneous physical resources to build logical networks based on edge servers for accommodating DTNs. In light of this, in this paper we investigate DTN slicing-enabled service provisioning in MEC, where each DTN slice consists of one master digital twin and a set of worker digital twins, and each worker digital twin is synchronized through collecting data from a respective object periodically. The master digital twin aggregates the processed data from worker digital twins to model the DTN continuously for user query services, whilst meeting delay requirements of users. We capture the utility gain of a DTN slicing request based on the DTN model quality at its master digital twin that is impacted by the Age of Information (AoI), and we focus on two novel optimization problems: the utility maximization problem for a single DTN slicing request, and the dynamic utility maximization problem for multiple DTN slicing requests. We propose an approximation algorithm for the former, and an online algorithm with a provable competitive ratio for the latter. We also evaluate the performance of the proposed algorithms through simulations. Experimental results demonstrate that the proposed algorithms are promising, outperforming their counterparts by at least 10.2%.",
+          "corpus_topic": "T10273",
+          "url": "https://openalex.org/W4401878812",
+          "same_sentence": true,
+          "matching_sentences": [
+            "AoI-Aware Service Provisioning in Edge Computing for Digital Twin Network Slicing Requests",
+            "We capture the utility gain of a DTN slicing request based on the DTN model quality at its master digital twin that is impacted by the Age of Information (AoI), and we focus on two novel optimization problems: the utility maximization problem for a single DTN slicing request, and the dynamic utility maximization problem for multiple DTN slicing requests."
+          ]
+        },
+        {
+          "id": "W4403721546",
+          "year": 2024,
+          "title": "Scheduling of Digital Twin Synchronization in Industrial Internet of Things: A Hybrid Inverse Reinforcement Learning Approach",
+          "abstract": "The digital transformation of industrial systems has been significantly influenced by the emergence of the Industrial Internet of Things. Digital twin (DT) technology plays a pivotal role in the transformation, serving as a bridge between the physical and digital realms. To support the efficient application of DT technology, the synchronization between physical entities (PEs) and DT models (DTMs) can not be ignored. Given the open nature of wireless channels, the diversity in synchronization mechanisms arising from the functional variations among PEs inevitably deteriorates the design of synchronization strategies. Moreover, a metric is required to gauge the synchronization between PEs and DTMs. In this article, a reinforcement learning (RL)-based online scheduling scheme is proposed to achieve efficient synchronization between DTMs and PEs with different mechanisms. Specifically, the Age of Information (AoI) is introduced as a metric to evaluate synchronization strategies. In addition, PEs are classified and share spectrum resources according to synchronous mechanisms, improving resource utilization efficiency. To ensure real-time scheduling, we propose a hybrid inverse RL-based scheme to support distributed time slot-level synchronization, reducing the need for manual intervention. Simulation results show that compared with other baseline RL schemes, the proposed scheme can reduce the AoI value more than 20% between the PE and the DTM.",
+          "corpus_topic": "T13553",
+          "url": "https://openalex.org/W4403721546",
+          "same_sentence": false,
+          "matching_sentences": []
+        },
+        {
+          "id": "W4404788318",
+          "year": 2024,
+          "title": "Cooperative Perception Aided Digital Twin Model Update and Migration in Mixed Vehicular Networks",
+          "abstract": "As an emerging technology, Digital Twin (DT) can provide a virtual representation of transportation infrastructures to achieve efficient and precise management of Intelligent Transportation Systems (ITS). However, a mixed traffic scenario of coexisting intelligent connected vehicles (ICVs) and non-intelligent connected vehicles (N-ICVs) increases challenges for digital ITS. N-ICVs are unable to generate and update their DT models independently due to constrained communication and computing capabilities. It is crucial to achieve real-time DT model update and migration of N-ICVs. In this paper, we propose a cooperative perception aided DT model update and migration approach, which dispatches ICVs to cooperatively sense and transmit information of nearby N-ICVs to assist in generating N-ICVs’ DT models. In particular, with the objective of minimizing the average maximum weighted age of information (AMWAoI), we jointly optimize the cooperative ICV selection as well as the bandwidth and computation allocations while guaranteeing the perception performance. We then propose a sensing data weighted size maximization matching algorithm to achieve an optimal ICV selection strategy, and the bandwidth and computation allocations are optimized by the gradient descent algorithm. Considering the dynamic nature of vehicular networks, a deep reinforcement learning-based access selection and DT model migration algorithm is further proposed to achieve continuous service provisioning. Simulation results demonstrate that the proposed algorithm achieves the lowest AMWAoI while meeting the perception performance requirement.",
+          "corpus_topic": "T13553",
+          "url": "https://openalex.org/W4404788318",
+          "same_sentence": false,
+          "matching_sentences": []
+        },
+        {
+          "id": "W4406362783",
+          "year": 2025,
+          "title": "Enabling low-latency digital twins for large-scale UAV networks using MQTT-based communication framework",
+          "abstract": "In recent developments within large-scale Unmanned Aerial Vehicle (UAV) networking, ensuring the accuracy and timeliness of real-time status updates has become increasingly critical. This paper proposes a new Centralized Message Queuing Telemetry Transport (MQTT)-based Communication framework(CMQC) specifically designed to improve real-time data transmission within a simulated large-scale UAV network. The primary objective of this study is to demonstrate the superior performance of the proposed framework in comparison to traditional communication methods such as MQTT, Transmission Control Protocol (TCP) socket-based communication, and Constrained Application Protocol (CoAP). Key performance metrics such as inter-process time interval, total completion time, jitter, and Age of Information (AoI) are evaluated to substantiate these improvements. Experimental results confirm that the MQTT-based framework significantly enhances real-time update capabilities, reduces latency, and improves overall network efficiency. These findings suggest that the proposed framework is a viable solution for enabling low-latency digital twins in large-scale UAV networks.",
+          "corpus_topic": "T13553",
+          "url": "https://openalex.org/W4406362783",
+          "same_sentence": false,
+          "matching_sentences": []
+        },
+        {
+          "id": "W4407782592",
+          "year": 2025,
+          "title": "Research on Integrated Sensing, Communication Resource Allocation, and Digital Twin Placement Based on Digital Twin in IoV",
+          "abstract": "To address the challenges faced by vehicles using integrated sensing and communication (ISAC) devices in maintaining sensing quality while maximizing the timeliness of sensing information, as well as the allocation of limited edge computing resources when large amounts of sensing data are uploaded to edge servers (ESs), we propose an integrated sensing, communication resource allocation, and digital twin (DT) placement scheme based on DT in IoV. First, a frame structure with an adjustable ISAC slot ratio was designed. Under the constraints of sensing mutual information and uplink communication rate, the timeliness of sensed data is enhanced by minimizing the Age of Information (AoI) during data transmission. Second, a vehicle DT (VDT) placement cost model, incorporating both latency and energy consumption, was constructed. The optimal VDT placement strategy was derived by minimizing placement costs, leading to efficient allocation of edge computing resources. Furthermore, considering the impact of vehicle mobility on real-time interaction between vehicles and VDTs, a migration utility based on vehicle migration latency and migration energy consumption between edge nodes was designed. On this basis, a joint system utility maximization optimization model was established, integrating sensing data AoI utility, VDT placement cost, and migration utility. Due to the continuous and discrete variables in the optimization problem, we develop an algorithm based on multiagent deep reinforcement learning (MADRL) to solve the problem, called SCDTP-MPDQN. Simulation results demonstrate the superiority of the proposed scheme in enhancing sensing information utility and system utility.",
+          "corpus_topic": "T10273",
+          "url": "https://openalex.org/W4407782592",
+          "same_sentence": false,
+          "matching_sentences": []
+        },
+        {
+          "id": "W4408323725",
+          "year": 2025,
+          "title": "Reliable Aerial-Computing-Assisted Digital Twin for Cognitive IoT: A Hierarchical Game Approach",
+          "abstract": "The Cognitive Internet of Things (CIoT) represents an advanced paradigm that equips IoT devices with cognitive abilities, enabling them to perceive, communicate, learn, reason, and adapt intelligently. This forms a key enabler for next-generation industrial systems. However, the limited local computing resources of CIoT devices make it challenging to perform complex computational tasks. To address this limitation, we propose a CIoT architecture supported by Digital Twin (DT), where the DT serves as a one-to-one virtual replica of the CIoT device, functioning as a “brain” for virtual simulation, data analysis, and intelligent decision-making. We deploy the DT in the drones, which act as aerial computing servers, providing a flexible, scalable, and cost-effective solution, particularly in areas with limited infrastructure. However, selecting reliable drones and designing appropriate incentive mechanisms remain challenging. To address these issues, we propose a hierarchical game-theoretic framework. First, we develop a reputation evaluation model based on the Theory of Planned Behavior (TPB) and the subjective logic model, followed by a coalition game approach to select reliable drones. Under conditions of information asymmetry, we then design a contract theory-based incentive mechanism to encourage drone participation in DT task execution. The Age of Information (AoI) metric is used to ensure the freshness of DT tasks. Numerical results demonstrate the effectiveness of the proposed hierarchical game-theoretic framework and reputation evaluation scheme.",
+          "corpus_topic": "T10273",
+          "url": "https://openalex.org/W4408323725",
+          "same_sentence": false,
+          "matching_sentences": []
+        },
+        {
+          "id": "W4408840923",
+          "year": 2025,
+          "title": "Freshness-Aware Device-to-Device Communication in Digital Twin Network for Disaster Management",
+          "abstract": "In a dynamic social Internet of Things (SIoT) environment, maintaining information freshness is vital for effective disaster management. This article models a digital twin-assisted SIoT network leveraging device-to-device (D2D) communication to address the critical challenge of minimizing the age of information (AoI). A digital twin-enabled AoI-driven framework is proposed to quantify freshness and ensure real-time freshness updates of devices in disaster scenarios. The problem is formulated to optimize AoI under imperfect channel state information (CSI), by incorporating signal strength, latency, and resource allocation constraints. Theproposeddigitaltwinspatio-temporalapproach (PDTSA) utilizes a spatio-temporal and hyperplane transformation concept for efficient resource management. By enabling D2D nodes to autonomously adapt transmission power and channel gain realization, the framework effectively minimizes AoI even in scenarios with limited CSI. Simulation results validate the performance of the proposed PDTSA achieving a 55.59% reduction in AoI and around a 12.1% increase in throughput compared to benchmark schemes. These results demonstrate the potential of the approach to enhance network efficiency and reliability, making it a promising solution for disaster management systems powered by SIoT. The proposed method may lead to an efficient solution for disaster management systems driven by the SIoT.",
+          "corpus_topic": "T13553",
+          "url": "https://openalex.org/W4408840923",
+          "same_sentence": true,
+          "matching_sentences": [
+            "This article models a digital twin-assisted SIoT network leveraging device-to-device (D2D) communication to address the critical challenge of minimizing the age of information (AoI).",
+            "A digital twin-enabled AoI-driven framework is proposed to quantify freshness and ensure real-time freshness updates of devices in disaster scenarios."
+          ]
+        },
+        {
+          "id": "W4409917100",
+          "year": 2025,
+          "title": "Digital Twin-Enabled Real-Time Optimization System for Traffic and Power Grid Management in 6G-Driven Smart Cities",
+          "abstract": "The advent of 6G-enabled Internet of Everything(IoE) technologies is set to revolutionize urban infrastructures by providing fast, consistent, and low-delay capabilities for communication. 6G connectivity will integrate traffic and power grids for adaptive urban management. However, current traffic networks and power grids face critical challenges such as fragmented data processing, delayed responses, and outdated resource management leading to inefficiencies like traffic congestion and power outages. In 6G-enabled smart grid cities, system complexity and interdependence demand dynamic, real-time solutions, further exacerbating inefficiencies. To address these issues, this study introduces Digital Twin-enabled Real-time Optimization System (DT-ROS), a dynamic framework designed to optimize urban traffic and power grid systems. DT-ROS integrates a dual-tier Digital Twin (DT) and an advanced scheduling framework based on Priority Age of Information Deep Q Scheduler (PAoI-QS). The dual-tier framework builds an elementary and Integrated Digital Twin (IDT) with Auto-Regressive Integrated Moving Average (ARIMA)-based forecasting for accurate real-time traffic and energy demand predictions. The advanced scheduling framework minimizes the Age of Information (AoI), ensuring decision-making relies on the most current and relevant data. By continuously monitoring and processing real-time data, DT-ROS creates virtual models to simulate system behavior and dynamically allocate resources. Simulation results demonstrate the effectiveness of DT-ROS, achieving a 30% reduction in traffic congestion and a 25% improvement in power grid stability compared to existing methods. To create effective, robust, and sustainable urban systems for future smart cities, DT-ROS addresses traffic and electricity problems.",
+          "corpus_topic": "T13553",
+          "url": "https://openalex.org/W4409917100",
+          "same_sentence": true,
+          "matching_sentences": [
+            "DT-ROS integrates a dual-tier Digital Twin (DT) and an advanced scheduling framework based on Priority Age of Information Deep Q Scheduler (PAoI-QS)."
+          ]
+        },
+        {
+          "id": "W4410394621",
+          "year": 2025,
+          "title": "Age of Information in Digital Twin Migration",
+          "abstract": "A Digital Twin (DT) is a virtual representation of a real physical system (PS) that interacts with other objects on its behalf. In these interactions, the Age of Information (AoI) is a key performance measure that is dependent on the DT's current network server placement. To maintain acceptable AoI performance as the system evolves, the DT location may have to be moved, which is referred to asDigital Twin migration. In this paper we consider the problem of DT migration in a vehicular system, focusing on minimizing the time-averaged AoI. In this type of system, it is difficult to maintain acceptable AoI performance due to the speed of the vehicles, which can result in frequent abrupt handoffs between different cellular domains. This makes the question of when to initiate DT migration an important one. The problem is formulated as a Markovian stopping problem and an optimal online algorithm is proposed using dynamic programming and the statistics of vehicular motion. A more computationally intensive adaptive version of this algorithm is also proposed where the dynamic programming tables are recomputed at each time step. A best-in-expectation algorithm is introduced that gives sub-optimal AoI performance but is more computationally efficient than in the optimal version. These algorithms are also compared to heuristics that do immediate migration and migration at handoff. An offline algorithm is formulated that provides a lower bound on the average AoI that is attainable. Performance results show that the proposed algorithm can significantly improve the efficiency of Digital Twin migrations compared to the other approaches while guaranteeing the minimized time-averaged AoI.",
+          "corpus_topic": "T13553",
+          "url": "https://openalex.org/W4410394621",
+          "same_sentence": true,
+          "matching_sentences": [
+            "Age of Information in Digital Twin Migration",
+            "To maintain acceptable AoI performance as the system evolves, the DT location may have to be moved, which is referred to asDigital Twin migration.",
+            "Performance results show that the proposed algorithm can significantly improve the efficiency of Digital Twin migrations compared to the other approaches while guaranteeing the minimized time-averaged AoI."
+          ]
+        },
+        {
+          "id": "W4410809019",
+          "year": 2025,
+          "title": "Digital Twin-Assisted Load-Balanced User Association and AoI-Aware Scheduling in IoT Networks",
+          "abstract": "In this paper, we propose a digital twin (DT) assisted-user device (UD)-base station (BS) association for cellular-supported internet of things (IoT) networks, and scheduling of uplink transmission of these devices to their associated BSs considering the age of information (AoI). Unlike existing work, we consider the scenario of a main base station (MBS) and several smaller base stations (SBSs), which is suitable for 5G and beyond 5G technology. We propose a novel Q-learning-inspired algorithm for simultaneous uplink throughput maximization and load balancing among the different BSs to associate the UDs away from the MBS and distribute them evenly between the SBSs as much as possible. We further take into account the maximum UD-association limit and limited coverage radius of each BS, which makes it closer to a realistic scenario. Another contribution is the proposal and analysis of heuristics-based scheduling of the UDs transmission to their respective BSs with the aim to reduce the overall AoI. Scheduling is important as many applications in the IoT networks require near-time or near-real-time updates for taking timely decisions and maintaining acceptable performance and safety levels. The AoI is an effective metric for the timeliness of information at a receiver, and the computational simplicity of the heuristics-based approach ensures that the scheduling decisions are taken promptly. Simulations results and comparison with several benchmark methods show that the proposed solution can achieve load balancing with a slight degradation in the cumulative maximum achievable throughput achieved in the network. The results also provide valuable insights into the joint performance of the proposed model and the benchmark UD-BS association and scheduling solutions with different packet generation rates for transmission by the UDs.",
+          "corpus_topic": "T13553",
+          "url": "https://openalex.org/W4410809019",
+          "same_sentence": true,
+          "matching_sentences": [
+            "Digital Twin-Assisted Load-Balanced User Association and AoI-Aware Scheduling in IoT Networks",
+            "In this paper, we propose a digital twin (DT) assisted-user device (UD)-base station (BS) association for cellular-supported internet of things (IoT) networks, and scheduling of uplink transmission of these devices to their associated BSs considering the age of information (AoI)."
+          ]
+        },
+        {
+          "id": "W4412567290",
+          "year": 2025,
+          "title": "From Age of Information to Age of Digital Twin: A Review on Synchronization Metrics for IoT Networks",
+          "abstract": "Recently, the advent of digital twins (DTs) has sparked significant interest in both business and academics offering new perspectives into our increasingly digitalized society. The aim of DT is to create a digital representation of a physical entity, be it a process, an object, or a system, by using the entity’s characteristics and behavior. This enables real-time prediction, optimization, monitoring, control, and better decision-making. The adoption of digital twins is growing in various industry verticals due to the rapid proliferation of the Internet of Things (IoT), computing power, artificial intelligence, and big data. Furthermore, the incorporation of metaverse and augmented reality technologies with digital twins bridges the gap between the physical and virtual worlds in manufacturing by providing intuitive ways to visualize and interact with DT data. Identifying the main performance metrics of a DT is crucial to develop a high-fidelity replica of the physical entity to ensure better informed decisions. Research and industry have focused on accuracy and synchronization as key performance metrics with varying definitions. To this end, the aim of this study is to survey the synchronization metrics used in the existing related literature and to establish a more representative synchronization measure for digital twins. Among all metrics, the freshness of the information delivered to the DT, coined as Age of Information (AoI), remains the most adopted measure. In this paper, we review the evaluation of AoI in different network scenarios and introduce Age of Digital Twin (AoDT) to reliably measure the synchronization gap between digital and physical twins. We proceed to formulating AoDT expressions in common network scenarios to be used for planning and developing high-fidelity digital twins.",
+          "corpus_topic": "T13553",
+          "url": "https://openalex.org/W4412567290",
+          "same_sentence": true,
+          "matching_sentences": [
+            "From Age of Information to Age of Digital Twin: A Review on Synchronization Metrics for IoT Networks",
+            "In this paper, we review the evaluation of AoI in different network scenarios and introduce Age of Digital Twin (AoDT) to reliably measure the synchronization gap between digital and physical twins."
+          ]
+        },
+        {
+          "id": "W4412939567",
+          "year": 2025,
+          "title": "Asynchronous Deep Reinforcement Learning for Semantic Communication and Digital-Twin Deployment in Transportation Networks",
+          "abstract": "The dynamically evolving and technologically-driven hybrid landscape of transportation networks integrated with advanced edge computing capabilities has demonstrated efficient communication and computation techniques to guarantee robust quality of services (QoS) to vehicles. However, conventional communication systems in the Internet of Vehicles (IoV) still encounter challenges in providing meaningful low-latency communication and AI-assisted real-time synchronization on the edge. One reason is that it has exhausted the Shannon limit by utilizing cellular, NOMA, and Wi-Fi technologies. Therefore, we present an integrated approach leveraging Semantic Communication (SC), and Digital Twin (DT) deployment to tackle the challenges caused by high-dimensional data exchanges and resource spectrum crunch leading to inevitable latency constraints. SC stimulates meaningful transmission of data to high-mobility vehicles by providing a relevant knowledge base (KB) and DT deployment. In this paper, we established the vehicular SC (VSC) model, and DT deployment strategy. We formulate a multi-objective optimization problem (MOP) to maximize the overall QoS of the system by jointly optimizing VSC and DT deployment. Compared to traditional deep-reinforcement learning (DRL) schemes, we propose a Digital Twin Semantic Sensing using the Multi-vehicle DRL ($DTS^{2}$-MVDL) algorithm which addresses the MOP and persistent issues of multi-dimensional, continuous, and discrete nature of the vehicular environment. Lastly, we employ age of Information (AoI), latency, and QoS as the performance metrics to determine the algorithmic efficiency.",
+          "corpus_topic": "T10761",
+          "url": "https://openalex.org/W4412939567",
+          "same_sentence": false,
+          "matching_sentences": []
+        },
+        {
+          "id": "W4413697432",
+          "year": 2025,
+          "title": "Digital Twin-Assisted Deep Reinforcement Learning for Joint Caching and Power Allocation in Vehicular Networks",
+          "abstract": "In recent years, digital twin technology has demonstrated remarkable potential in intelligent transportation systems, leveraging its capabilities of high-precision virtual mapping and real-time dynamic simulation of physical entities. By integrating multi-source data, it constructs virtual replicas of vehicles, roads, and infrastructure, enabling in-depth analysis and optimal decision-making for traffic scenarios. In vehicular networks, existing information caching and transmission systems suffer from low real-time information update and serious transmission delay accumulation due to outdated storage mechanism and insufficient interference coordination, thus leading to a high age of information (AoI). In response to this issue, we focus on pairwise road side unit (RSU) collaboration and propose a digital twin-integrated framework to jointly optimize information caching and communication power allocation. We model the tradeoff between information freshness and resource utilization to formulate an AoI-minimization problem with energy consumption and communication rate constraints, which is solved through deep reinforcement learning within digital twin systems. Simulation results show that our approach reduces the AoI by more than 12 percent compared with baseline methods, validating its effectiveness in balancing information freshness and communication efficiency.",
+          "corpus_topic": "T13553",
+          "url": "https://openalex.org/W4413697432",
+          "same_sentence": true,
+          "matching_sentences": [
+            "We model the tradeoff between information freshness and resource utilization to formulate an AoI-minimization problem with energy consumption and communication rate constraints, which is solved through deep reinforcement learning within digital twin systems."
+          ]
+        },
+        {
+          "id": "W4414603109",
+          "year": 2025,
+          "title": "Age-of-Information-Aware Hierarchical Collaborative Inference in Digital Twin-Enabled Vehicular Edge Computing",
+          "abstract": "Digital twin-enabled vehicular edge computing leverages virtual representations of physical vehicles to facilitate real-time intelligent services such as collaborative perception, trajectory prediction, fault diagnosis, and proactive decision-making through seamless integration of sensing, computing, and communication resources. The effectiveness of these services critically depends on the timely execution of deep learning inference tasks. However, vehicular mobility and dynamic contention for limited edge resources lead to significant delays in inference execution, thereby degrading the accuracy of digital twin-assisted decision-making. To address this challenge, we propose a hierarchical framework for collaborative inference and digital twin deployment. At the upper layer, a mobility-aware strategy for inference task offloading and digital twin deployment is employed, which incorporates dynamic action-space pruning to select edge nodes based on vehicular mobility patterns and link stability. At the lower layer, a delay-resource gradient-based optimization mechanism is designed to adaptively allocate computational resources by matching dynamic inference demands with available edge capacity. Extensive simulations demonstrate the effectiveness of the proposed approach, showing a reduction of at least 15% in Age of Information (AoI) compared to the baseline methods. Moreover, our approach significantly improves the inference efficiency and system resource utilization, and reduces the deadline violation rate.",
+          "corpus_topic": "T10273",
+          "url": "https://openalex.org/W4414603109",
+          "same_sentence": false,
+          "matching_sentences": []
+        },
+        {
+          "id": "W4415125340",
+          "year": 2025,
+          "title": "Model Migration in Digital Twin-Empowered Vehicular Edge Computing With AoI-Aware Decentralized Bilevel Learning",
+          "abstract": "The accuracy of digital twin models hinges on the prompt collection of information from the vehicular environment. However, the high mobility of vehicles and the dynamically changing network environment pose significant challenges. Dynamic twin model migration can reduce the Age of Information (AoI) by bringing twin models closer to their vehicles. Existing works rarely consider the inherent differences in optimization cycles between digital twin model migration and data upload, which potentially leads to suboptimal cost efficiency and information freshness. Specifically, real-time vehicular data must be rapidly uploaded to edge servers to ensure the accuracy and timeliness of digital twin models, while frequent migration of twin models over short periods incurs substantial costs. Therefore, we propose a dual-timescale bilevel learning approach, where the upper-layer learning optimizes twin model migration decisions on a long timescale to achieve forward-looking model migration, and the lower-layer learning optimizes data upload and resource allocation decisions on a short timescale to ensure the accuracy and timeliness of digital twin models. Then, we design a multi-agent selective parameter sharing approach based on spatiotemporal dependency correlations to accelerate model convergence and reduce communication costs among agents. Furthermore, through a rigorous theoretical analysis, we prove the convergence of the dual-timescale bilevel learning with broad applicability. Finally, numerical results demonstrate that our algorithm outperforms comparison algorithms in terms of convergence, AoI, and system cost, achieving at least a 21.30% reduction in AoI and a 14.58% reduction in system cost compared to the benchmark algorithms.",
+          "corpus_topic": "T10273",
+          "url": "https://openalex.org/W4415125340",
+          "same_sentence": true,
+          "matching_sentences": [
+            "Model Migration in Digital Twin-Empowered Vehicular Edge Computing With AoI-Aware Decentralized Bilevel Learning"
+          ]
+        },
+        {
+          "id": "W4415367578",
+          "year": 2025,
+          "title": "Simple Bounds on Fidelity-Timeliness Tradeoff of Intelligent Communications for Real-Time CV",
+          "abstract": "Real-time computer vision (CV) is expected to play a vital role in virtual/augmented reality, factory automation, digital twin, and metaverse. To fully unlock its potential, latency- or freshness-constrained communications with a fidelity criterion has attracted considerable recent attention. One of its fundamental limits is the fidelity-timeliness tradeoff (FTT) that still remains open. In this paper, we investigate real-time CV oriented video streaming over AWGN and fading channels with fixed/variable-length lossy compression or even burst arrivals, in which reinforcement learning (RL) inspired intelligent cross-layer scheduling is adopted to minimize the distortion while satisfying a hard-delay or age-of-information (AoI) constraint. A low-complexity algorithm based on constrained Markov decision process (CMDP) and binary search is presented to compute the optimal FTT numerically. To shed more light on FTT, simple analytical upper and lower bounds are derived by leveraging the structural Markovian analysis of conceived bounding policies and saddle-point approximations. An asymptotic analysis will demonstrate that the gap between two bounds vanishes as the signal-to-noise-ratio (SNR) increases, thereby allowing the squeeze theorem to give an optimal but yet analytical FTT in the high-SNR regime. Finally, we find a distortion floor, below which the target AoI/latency becomes infinite, no matter how we increase the power supply.",
+          "corpus_topic": "T13553",
+          "url": "https://openalex.org/W4415367578",
+          "same_sentence": false,
+          "matching_sentences": []
+        },
+        {
+          "id": "W4416040395",
+          "year": 2025,
+          "title": "Exploiting age of information in network digital twins for AI-driven real-time link blockage detection",
+          "abstract": "The Line-of-Sight (LoS) identification is crucial to ensure reliable high-frequency communication links, especially those vulnerable to blockages. Network Digital Twins and Artificial Intelligence are key technologies enabling blockage detection (LoS identification) for high-frequency wireless systems, e.g., 6 > GHz. In this work, we enhance Network Digital Twins by incorporating Age of Information (AoI) metrics, a quantification of status update freshness, enabling reliable real-time blockage detection (LoS identification) in dynamic wireless environments. By integrating raytracing techniques, we automate large-scale collection and labeling of channel data, specifically tailored to the evolving conditions of the environment. The introduced AoI is integrated with the loss function to prioritize more recent information to fine-tune deep learning models in case of performance degradation (model drift). The effectiveness of the proposed solution is demonstrated in realistic urban simulations, highlighting the trade-off between input resolution, computational cost, and model performance. A resolution reduction of 4 × 8 from an original channel sample size of ( 32 , 1024 ) along the angle and subcarrier dimension results in a computational speedup of 32 times. The proposed fine-tuning successfully mitigates performance degradation while requiring only 1 % of the available data samples, enabling automated and fast mitigation of model drifts.",
+          "corpus_topic": "T10936",
+          "url": "https://openalex.org/W4416040395",
+          "same_sentence": true,
+          "matching_sentences": [
+            "Exploiting age of information in network digital twins for AI-driven real-time link blockage detection",
+            "In this work, we enhance Network Digital Twins by incorporating Age of Information (AoI) metrics, a quantification of status update freshness, enabling reliable real-time blockage detection (LoS identification) in dynamic wireless environments."
+          ]
+        },
+        {
+          "id": "W7117471873",
+          "year": 2025,
+          "title": "Joint Information Freshness Optimization for Digital Twin Communication Infrastructure Through Hierarchical Deep Reinforcement Learning",
+          "abstract": "In recent years, Digital Twin (DT) has emerged as a transformative paradigm for enabling the future of the Internet of Things. By mapping the real-time status of physical entities to their digital counterparts, DTs facilitate the creation of high-fidelity, interactive environments suitable for advanced simulation and deeper insight. One of the key challenges lies in achieving a sufficient level of convergence between Physical Twins (PTs) and their corresponding DTs. To tackle this challenge, we introduce a mobile edge computing environment that enables the coordination between PTs and DTs in Digital Twin Networks (DTNs) by offloading data transmission and processing tasks to the edge. A Hierarchical Deep Reinforcement Learning (HDRL) framework is proposed to improve DT-PT synchronization and enhance coordination effectiveness in optimizing information freshness across multiple action policies within the Digital Twin Communication Infrastructure (DTCI). Our approach is validated through a DTCI simulator, where comprehensive evaluations of age of information performance are conducted. Experimental results show that our HDRL-based solution significantly enhances the information freshness under constrained DTCI resources and across diverse environmental conditions.",
+          "corpus_topic": "T13553",
+          "url": "https://openalex.org/W7117471873",
+          "same_sentence": false,
+          "matching_sentences": []
+        }
+      ],
+      "prior_count": 0,
+      "window_count": 28,
+      "same_sentence_count": 15
+    },
+    {
+      "pair": [
+        "ISAC",
+        "wireless power transfer"
+      ],
+      "prior_records": [],
+      "window_records": [
+        {
+          "id": "W4382618630",
+          "year": 2023,
+          "title": "Security and Privacy for Reconfigurable Intelligent Surface in 6G: A Review of Prospective Applications and Challenges",
+          "abstract": "While sixth-generation (6G) wireless systems are expected to bring about an explosion of accessible user information and novel technologies, along with new threats to terrestrial and non-terrestrial networks, major concerns associated with the development of 6G networks are privacy and security. Reconfigurable intelligent surfaces (RISs), which have recently emerged as promising candidates to support 6G physical platforms, have proved to be capable of boosting security of next-generation wireless systems. However, due to their easy reconfigurability and low cost, RISs are vulnerable to several security threats, and this vulnerability has not yet been thoroughly addressed in previous research. To fill this gap in the literature, in this review, we aim to thoroughly analyze the security challenges affecting RIS-empowered 6G wireless networks. To this end, we review the attributes of RISs that distinguish them from other relevant technologies, such as multiple-input-multiple-output (MIMO), conventional relaying, backscatter communication (BackCom), as well as outline security and privacy attacks in RIS-assisted 6G applications. Our specific focus is on security and privacy threats associated with the use of RISs with different vital 6G technologies, including millimeter wave (mmWave), terahertz (THz), device-to-device (D2D) communication, Internet of Things (IoT) networks, multi-access edge computing (MEC), integrated sensing and communication (ISAC), simultaneous wireless information and power transfer (SWIPT), and non-terrestrial network. The review concludes with an outline of open research challenges and promising future directions to further increase secrecy of RIS-assisted 6G applications. The results of this review contribute to previous research on 6G network security, in general, and RIS-based 6G network security, in particular.",
+          "corpus_topic": "T11458",
+          "url": "https://openalex.org/W4382618630",
+          "same_sentence": true,
+          "matching_sentences": [
+            "Our specific focus is on security and privacy threats associated with the use of RISs with different vital 6G technologies, including millimeter wave (mmWave), terahertz (THz), device-to-device (D2D) communication, Internet of Things (IoT) networks, multi-access edge computing (MEC), integrated sensing and communication (ISAC), simultaneous wireless information and power transfer (SWIPT), and non-terrestrial network."
+          ]
+        },
+        {
+          "id": "W4385695860",
+          "year": 2023,
+          "title": "Joint Target Sensing and Energy-Harvesting-Based Remote State Monitoring: A CMDP Approach",
+          "abstract": "The emerging paradigm of perceptive networks has attracted much recent attention to the integration of communication and sensing functionalities. In this letter, we mainly consider an integrated sensing and communication (ISAC) system comprised of a target and multiple energy harvesting (EH) enabled low-power sensors. To support a monitoring task by charging the sensors with radiated radio-frequency power while keeping sensing the target, a transmit beamforming-based scheme is designed for focusing energy in the directions of sensors and the target. Given a quality-of-service (QoS) constraint on the sensing task, a unified stochastic scheduling scheme is presented to assure the freshness of the sensor information at a monitor. Under the stochastic scheduling scheme, we minimize the average Age of Information (AoI) of all sensors by dynamically adjusting transmission power and beamforming weights in use. Given a power constraint, the optimal scheduling policy is obtained by a constrained Markov Decision Process (CMDP) approach. More specifically, an optimal tradeoff between the average power and average AoI is revealed through linear programming (LP) formulation, which is further demonstrated by extensive numerical results.",
+          "corpus_topic": "T13553",
+          "url": "https://openalex.org/W4385695860",
+          "same_sentence": true,
+          "matching_sentences": [
+            "In this letter, we mainly consider an integrated sensing and communication (ISAC) system comprised of a target and multiple energy harvesting (EH) enabled low-power sensors."
+          ]
+        },
+        {
+          "id": "W4393405213",
+          "year": 2024,
+          "title": "Poised: Probabilistic On-Demand Charging Scheduling for ISAC-Assisted WRSNs With Multiple Mobile Charging Vehicles",
+          "abstract": "The internet of things (IoT) and wireless sensor networks (WSNs) face an energy shortage challenge that could be overcome by the novel wireless power transfer (WPT) technology. The combination of WSNs and WPT is known as wireless rechargeable sensor networks (WRSNs), with the charging efficiency and charging scheduling being the primary concerns. Therefore, this paper proposes a probabilistic on-demand charging scheduling for integrated sensing and communication (ISAC)-assisted WRSNs with multiple mobile charging vehicles (MCVs) that addresses three parts. First, it considers the four attributes with their probability distributions to balance the charging load on each MCV. The attributes are residual energy of charging node, distance from MCV to charging node, degree of charging node, and charging node betweenness centrality. Second, it considers the efficient charging factor strategy to partially charge network nodes. Finally, it employs the ISAC concept to efficiently utilize the wireless resources to reduce the traveling cost of each MCV and to avoid the charging conflicts between them. The simulation results show that the proposed protocol outperforms cutting-edge protocols in terms of energy usage efficiency, charging delay, charging coverage, survival rate, travel distance, queue length, and service time.",
+          "corpus_topic": "T10080",
+          "url": "https://openalex.org/W4393405213",
+          "same_sentence": false,
+          "matching_sentences": []
+        },
+        {
+          "id": "W4393955155",
+          "year": 2024,
+          "title": "Communication and sensing performance study of NOMA-ISAC system with IRS-assisted SWIPT",
+          "abstract": "Integrated sensing and communication (ISAC) and non-orthogonal multiple access (NOMA) are critical technologies for beyond 5th generation (B5G) and 6th generation mobile communications owing to their exceptional spectral efficiency and efficient hardware resource utilization. These technologies are widely utilized in emerging industries such as intelligent transportation systems for smart cars. Based on this, this paper explores a single-lane scenario using a NOMA-ISAC network, complemented by the assistance of an intelligent reflecting surface (IRS) and simultaneous wireless information and power transfer (SWIPT). The purpose of this investigation is to jointly evaluate the performance of both radar and communication functions. That is, the base station (BS), the detection vehicle (Alice), and the target vehicle (Bob) form a NOMA-ISAC network, the network can achieve both energy harvesting with the assistance of an IRS, and sensing of Bob by Alice. In particular, an energy harvesting strategy with time switching is used to implement energy supply from BS to Alice. Closed-form expressions are derived to evaluate the outage probability (OP) for Alice and Bob. The probability of detection (PD) and joint detection communication coverage probability (JDCCP) at Alice is also analyzed.",
+          "corpus_topic": "T11458",
+          "url": "https://openalex.org/W4393955155",
+          "same_sentence": true,
+          "matching_sentences": [
+            "Communication and sensing performance study of NOMA-ISAC system with IRS-assisted SWIPT",
+            "Based on this, this paper explores a single-lane scenario using a NOMA-ISAC network, complemented by the assistance of an intelligent reflecting surface (IRS) and simultaneous wireless information and power transfer (SWIPT).",
+            "That is, the base station (BS), the detection vehicle (Alice), and the target vehicle (Bob) form a NOMA-ISAC network, the network can achieve both energy harvesting with the assistance of an IRS, and sensing of Bob by Alice."
+          ]
+        },
+        {
+          "id": "W4400526331",
+          "year": 2024,
+          "title": "Reconfigurable Intelligent Surfaces for 6G: Emerging Hardware Architectures, Applications, and Open Challenges",
+          "abstract": "Reconfigurable intelligent surfaces (RISs) are rapidly gaining prominence in the realm of 5G-advanced and predominantly 6G mobile networks, offering a revolutionary approach to optimizing wireless communications. This article delves into the intricate world of the RIS technology, exploring its diverse hardware architectures and the resulting versatile operating modes. These include RISs with signal reception and processing units, sensors, amplification units, transmissive capability, multiple stacked components, and dynamic metasurface antennas (DMAs). Furthermore, we shed light on emerging RIS applications, such as index and reflection modulation, noncoherent modulation, next-generation multiple access (NGMA), integrated sensing and communications (ISAC), energy harvesting (EH), as well as aerial and vehicular networks. These exciting applications are set to transform the way we will wirelessly connect in the upcoming era of 6G. Finally, we review recent experimental RIS setups and present various open problems of the overviewed RIS hardware architectures and their applications. From enhancing network coverage to enabling new communication paradigms, RIS-empowered connectivity is poised to play a pivotal role in shaping the future of wireless networking. This article unveils the underlying principles and potential impacts of RISs, focusing on cutting-edge developments of this physical-layer smart connectivity technology.",
+          "corpus_topic": "T11458",
+          "url": "https://openalex.org/W4400526331",
+          "same_sentence": true,
+          "matching_sentences": [
+            "Furthermore, we shed light on emerging RIS applications, such as index and reflection modulation, noncoherent modulation, next-generation multiple access (NGMA), integrated sensing and communications (ISAC), energy harvesting (EH), as well as aerial and vehicular networks."
+          ]
+        },
+        {
+          "id": "W4401210837",
+          "year": 2024,
+          "title": "Recent Trends in Cloud Radio Access Networks",
+          "abstract": "Massive surge in mobile data traffic, high power consumption, and limited spectrum availability are the major challenges of existing cellular networks. Industries and academia have conducted many studies and proposed solutions to meet the exploding user demand and minimize the network operators’ capital and operational expenditures. The cloud radio access network (CRAN) system is a paradigm shift for cellular networks due to its central processing, which is also considered a potential candidate for 5G and beyond fifth generation (5G) networks. This paper presents a comprehensive overview of the state-of-the-art CRAN architecture and critically analyzes its performance metrics. Moreover, it provides the first holistic insight into the recent advances in CRAN architecture; integrating CRAN architecture with state-of-the-art technologies such as massive multiple-input multiple output (MIMO) systems by equipping the transmitter and the receiver with multiple antennas, intelligent reflecting surfaces, unmanned aerial vehicles, integrated sensing and communication, rate splitting method, and energy harvesting. Further, the related research challenges are also discussed, proposing future directions.",
+          "corpus_topic": "T10148",
+          "url": "https://openalex.org/W4401210837",
+          "same_sentence": true,
+          "matching_sentences": [
+            "Moreover, it provides the first holistic insight into the recent advances in CRAN architecture; integrating CRAN architecture with state-of-the-art technologies such as massive multiple-input multiple output (MIMO) systems by equipping the transmitter and the receiver with multiple antennas, intelligent reflecting surfaces, unmanned aerial vehicles, integrated sensing and communication, rate splitting method, and energy harvesting."
+          ]
+        },
+        {
+          "id": "W4402768965",
+          "year": 2024,
+          "title": "ISAC-Assisted Wireless Rechargeable Sensor Networks with Multiple Mobile Charging Vehicles",
+          "abstract": "As IoT-based wireless sensor networks (WSNs) become more prevalent, the issue of energy shortages becomes more pressing. One potential solution is the use of wireless power transfer (WPT) technology, which is the key to building a new shape of wireless rechargeable sensor networks (WRSNs). However, efficient charging and scheduling are critical for WRSNs to function properly. Motivated by the fact that probabilistic techniques can help enhance the effectiveness of charging scheduling for WRSNs, this article addresses the aforementioned issue and proposes a novel ISAC-assisted WRSN protocol. In particular, our proposed protocol considers several factors to balance the charging load on each mobile charging vehicle (MCV), uses an efficient charging factor strategy to partially charge network devices, and employs the ISAC concept to reduce the traveling cost of each MCV and prevent charging conflicts. Simulation results demonstrate that this protocol outperforms other classic, cutting-edge protocols in multiple areas.",
+          "corpus_topic": "T10080",
+          "url": "https://openalex.org/W4402768965",
+          "same_sentence": false,
+          "matching_sentences": []
+        },
+        {
+          "id": "W4407690662",
+          "year": 2025,
+          "title": "Active and STAR-RIS-Assisted MIMO ISAC Systems With SWIPT",
+          "abstract": "As an innovative framework for sustainable communication within next-generation networks, reconfigurable intelligent surfaces (RISs) have developed potential transformation in improving simultaneous wireless information and power transfer (SWIPT). Alongside SWIPT, integrated sensing and communication (ISAC) has gained significant attention for its ability to combine communication and sensing functionalities within the same infrastructure, optimizing resource utilization and improving system performance. In this paper, we propose a framework that integrates an active (A-RIS) and simultaneous transmitting and reflecting RIS (STAR-RIS) assisted multiple-input multiple-output (MIMO) technology for SWIPT in an ISAC system. The system consists of an A-RIS, a STAR-RIS, a dual functional base station (DFBS), a group of reflection and transmission communication users (CUs) and reflection and transmission energy receiving devices (EDs), sensing targets simultaneously with the aid of RIS. We formulate an optimization problem to maximize the target rate while balancing the communication rate under energy harvesting (EH) constraints, and phase-shifts constraints. It implies the trade-offs between target sensing accuracy and communication performance, demonstrating the potential of RIS to enhance system capabilities in diverse ISAC scenarios. The optimization problem and its constraints are inherently non-convex due to the high coupling between variables. Consequently, we employ the minimum mean square error method to address the non-convex nature of the problem. Thereby, it simplifies the problem by transforming it into a more manageable form and then applying an alternating optimization framework. This framework addresses the design of beamforming challenges at both the DFBS and the RIS (A-RIS/STAR-RIS) separately, by solving them iteratively using general approximation techniques. The analysis highlights the advantages of the proposed ARIS and STAR-RIS assisted SWIPT for ISAC framework over conventional RIS by achieving performance gain of 12-15%.",
+          "corpus_topic": "T11458",
+          "url": "https://openalex.org/W4407690662",
+          "same_sentence": true,
+          "matching_sentences": [
+            "Active and STAR-RIS-Assisted MIMO ISAC Systems With SWIPT",
+            "Alongside SWIPT, integrated sensing and communication (ISAC) has gained significant attention for its ability to combine communication and sensing functionalities within the same infrastructure, optimizing resource utilization and improving system performance.",
+            "In this paper, we propose a framework that integrates an active (A-RIS) and simultaneous transmitting and reflecting RIS (STAR-RIS) assisted multiple-input multiple-output (MIMO) technology for SWIPT in an ISAC system.",
+            "The analysis highlights the advantages of the proposed ARIS and STAR-RIS assisted SWIPT for ISAC framework over conventional RIS by achieving performance gain of 12-15%."
+          ]
+        },
+        {
+          "id": "W4407693382",
+          "year": 2025,
+          "title": "Throughput Maximization Design for RIS-Assisted WPCN-NOMA-Based ISAC Systems",
+          "abstract": "In this paper, a reconfigurable intelligent surface (RIS) is utilized to assist wireless-powered communication network (WPCN) for achieving integrated sensing and communication (ISAC). In this system, the ISAC base station (BS) first performs radar sensing for multiple targets and wireless power transfer (WPT) for multiple energy-constrained devices with assistance of RIS during the downlink (DL), then all devices transmit their data to the ISAC BS in the uplink (UL) by employing non-orthogonal multiple access (NOMA) with the use of harvested energy. To maximize the sum achievable throughput subject to the quality of service (QoS) constraints of communication devices and sensing quality constraint of targets, we jointly optimize the energy beamforming matrix, radar beamforming matrix, phase shift matrix of RIS, and transmission timeslot allocation in the DL and UL durations. To tackle this non-convexity problem, a two-stage solution is proposed. In the first stage, the energy and radar beamforming matrices, and phase shift matrix of RIS in the DL can be derived according to the penalty-based successive convex approximation (SCA) algorithm and Riemannian conjugate gradient (RCG) algorithm, respectively. In the second stage, the transmission timeslot allocation and phase shift matrix of RIS in the UL are obtained via the polar point method and penalty-based RCG algorithm, respectively. The final optimal results of each stage are yielded based on alternating optimization (AO) algorithm. Numerical results verify the significant improvement of deploying RIS for WPT and data transmission, and the superiority of the proposed optimization solution in improving the sensing performance and achievable throughput compared to other schemes.",
+          "corpus_topic": "T11458",
+          "url": "https://openalex.org/W4407693382",
+          "same_sentence": true,
+          "matching_sentences": [
+            "In this system, the ISAC base station (BS) first performs radar sensing for multiple targets and wireless power transfer (WPT) for multiple energy-constrained devices with assistance of RIS during the downlink (DL), then all devices transmit their data to the ISAC BS in the uplink (UL) by employing non-orthogonal multiple access (NOMA) with the use of harvested energy."
+          ]
+        },
+        {
+          "id": "W4409325843",
+          "year": 2025,
+          "title": "Secure Integrated Sensing and SWIPT via Active IRS",
+          "abstract": "To achieve sustainable communication and sensing, simultaneous wireless information and power transfer (SWIPT) has been introduced into integrated sensing and communication (ISAC). However, this combination brings significant security challenges due to signal multiplexing and spectrum sharing. In this paper, an active intelligent reflecting surface (IRS) assisted secure integrated sensing and SWIPT system is proposed with the power splitting (PS) model adopted. To maximize the harvested power while satisfying the constraints of sidelobe level ratio and secrecy rate, a problem is formulated to jointly optimize the transmit beamforming, artificial noise (AN) vectors, PS ratios, and amplification factors and phase shifts of active IRS, which is difficult to solve due to the coupled variables. To this end, we decompose it into two sub-problems, and propose two alternating optimization (AO) algorithms to solve them. First, an AO algorithm based on semi-definite relaxation (SDR) is developed. Specifically, we develop a two-layer algorithm to obtain the transmit beamforming matrix, AN covariance matrix and PS ratios, and utilize the penalty-based method to design the coefficients of active IRS. To reduce the complexity caused by the high-dimensional matrix operation of SDR, an AO algorithm based on successive convex approximation (SCA) is proposed, which can approximate the original problem as a sequence of convex counterparts via the first-order Taylor expansion. Simulation results show that the SCA-based AO algorithm can achieve the performance close to that of SDR with lower complexity.",
+          "corpus_topic": "T11458",
+          "url": "https://openalex.org/W4409325843",
+          "same_sentence": true,
+          "matching_sentences": [
+            "To achieve sustainable communication and sensing, simultaneous wireless information and power transfer (SWIPT) has been introduced into integrated sensing and communication (ISAC)."
+          ]
+        },
+        {
+          "id": "W4412389682",
+          "year": 2025,
+          "title": "Energy-Efficient Near-Field Integrated Sensing and Communication: A Comprehensive Review",
+          "abstract": "The pervasive scale of networks brought about by smart city applications has created infeasible energy footprints and necessitates the inclusion of sensing sustained operations with minimal human intervention. Consequently, integrated sensing and communication (ISAC) is emerging as a key technology for 6G systems. ISAC systems realize dual functions using shared spectrum, which complicates interference management. This motivates the development of advanced signal processing and multiplexing techniques. In this context, extremely large antenna arrays (ELAAs) have emerged as a promising solution. ELAAs offer substantial gains in spatial resolution, enabling precise beamforming and higher multiplexing gains by operating in the near-field (NF) region. Despite these advantages, the use of ELAAs increases energy consumption and exacerbates carbon emissions. To address this, NF multiple-input multiple-output (NF-MIMO) systems must incorporate sustainable architectures and scalable solutions. This paper provides a comprehensive review of the various methodologies utilized in the design of energy-efficient NF-MIMO-based ISAC systems. It introduces the foundational principles of the latest research while identifying the strengths and limitations of green NF-MIMO-based ISAC systems. Furthermore, this work provides an in-depth analysis of the open challenges associated with these systems. Finally, it offers a detailed overview of emerging opportunities for sustainable designs, encompassing backscatter communication, dynamic spectrum access, fluid antenna systems, reconfigurable intelligent surfaces, and energy harvesting technologies.",
+          "corpus_topic": "T11458",
+          "url": "https://openalex.org/W4412389682",
+          "same_sentence": false,
+          "matching_sentences": []
+        },
+        {
+          "id": "W4413344008",
+          "year": 2025,
+          "title": "Self-Sustainable Multi-Functional RIS-Enabled Integrated Sensing and Communication Systems",
+          "abstract": "Reconfigurable intelligent surface (RIS)-enabled integrated sensing and communication (ISAC) systems enhance spectrum efficiency and sensing accuracy. Building on this, we propose a novel self-sustainable multi-functional RIS (S-MFRIS) concept that supports multiple functionalities: reflection, refraction, amplification, energy harvesting, and target sensing. By harvesting energy from incident signals, the S-MFRIS can reflect, refract, and amplify signals without needing an external power supply, effectively overcoming double-fading attenuation. Furthermore, by deploying low-cost sensor elements, the S-MFRIS can capture echo signals from multiple targets, mitigating the signal attenuation commonly associated with multi-hop links. Then, we establish an S-MFRIS-enabled ISAC system and formulate an optimization problem to maximize the signal-to-interference-plus-noise ratio (SINR) of the sensing targets, subject to constraints on communication rate, power budget, and reflection coefficients. To solve this non-convex problem, we decompose it into three sub-problems, which are efficiently addressed using an iterative algorithm. Simulation and numerical results demonstrate the following key findings: (1) The proposed algorithm achieves better convergence and performance than the semidefinite relaxation-based and random-based algorithms. (2) The performance of the MFRIS-aided system varies under different operating protocols, with the self-sustainable MFRIS outperforming other schemes, particularly when the power budget is sufficient. (3) The proposed S-MFRIS achieves$30\\%-46\\%$sensing SINR gains at most for the same total power budget or element configuration. (4) The number of sensing elements improves sensing performance up to a certain point, after which further increases in the number of elements yield diminishing returns.",
+          "corpus_topic": "T11458",
+          "url": "https://openalex.org/W4413344008",
+          "same_sentence": false,
+          "matching_sentences": []
+        },
+        {
+          "id": "W4415706968",
+          "year": 2025,
+          "title": "Cooperative NOMA Meets Emerging Technologies: A Survey for Next-Generation Wireless Networks",
+          "abstract": "The emerging demands of sixth-generation wireless networks, such as ultra-connectivity, native intelligence, and cross-domain convergence, are bringing renewed focus to cooperative non-orthogonal multiple access (C-NOMA) as a fundamental enabler of scalable, efficient, and intelligent communication systems. C-NOMA builds on the core benefits of NOMA by leveraging user cooperation and relay strategies to enhance spectral efficiency, coverage, and energy performance. This article presents a comprehensive and forward-looking survey on the integration of C-NOMA with key enabling technologies, including radio frequency energy harvesting, cognitive radio networks, reconfigurable intelligent surfaces, space-air-ground integrated networks, and integrated sensing and communication-assisted semantic communication. Foundational principles and relaying protocols are first introduced to establish the technical relevance of C-NOMA. Then, a focused investigation is conducted into protocol-level synergies, architectural models, and deployment strategies across these technologies. Beyond integration, this article emphasizes the orchestration of C-NOMA across future application domains such as digital twins, extended reality, and e-health. In addition, it provides an extensive and in-depth review of recent literature, categorized by relaying schemes, system models, performance metrics, and optimization paradigms, including model-based, heuristic, and AI-driven approaches. Finally, open challenges and future research directions are outlined, spanning standardization, security, and cross-layer design, positioning C-NOMA as a key pillar of intelligent next-generation network architectures.",
+          "corpus_topic": "T11458",
+          "url": "https://openalex.org/W4415706968",
+          "same_sentence": true,
+          "matching_sentences": [
+            "This article presents a comprehensive and forward-looking survey on the integration of C-NOMA with key enabling technologies, including radio frequency energy harvesting, cognitive radio networks, reconfigurable intelligent surfaces, space-air-ground integrated networks, and integrated sensing and communication-assisted semantic communication."
+          ]
+        },
+        {
+          "id": "W4417131258",
+          "year": 2025,
+          "title": "Multi-UAV Enabled Integrated Sensing and Wireless Powered Communication: A Robust Multi-Objective Approach",
+          "abstract": "The integration of sensing and communication functions is a fundamental paradigm for enabling robust and resource-efficient unmanned aerial vehicle (UAV)-assisted wireless networks. This paper addresses the optimization of integrated sensing and communication (ISAC) systems in UAV-aided wireless networks featuring wireless power transfer (WPT). We propose a novel architecture wherein multiple UAV-based radars concurrently serve multiple clusters of energy-limited communication users while performing sensing tasks. Initially, radars sense the environment, enabling users to harvest and store energy from radar transmissions. Subsequently, this stored energy facilitates uplink communication from nodes to UAVs. Our multi-objective design problem optimizes UAV trajectories, radar transmit waveforms, radar receive filters, time scheduling, and uplink powers to enhance both radar and communication system performance. Incorporating user location uncertainty, we formulate a robust non-convex optimization problem. To address this, we employ an alternating optimization approach, complemented by fractional programming, S-procedure, and majorization-minimization (MM) techniques. Numerical examples illustrate the efficacy of our method across diverse scenarios.",
+          "corpus_topic": "T11133",
+          "url": "https://openalex.org/W4417131258",
+          "same_sentence": true,
+          "matching_sentences": [
+            "This paper addresses the optimization of integrated sensing and communication (ISAC) systems in UAV-aided wireless networks featuring wireless power transfer (WPT)."
+          ]
+        },
+        {
+          "id": "W7117737302",
+          "year": 2025,
+          "title": "A Comprehensive Review of Architectural, Algorithmic, and Technological Innovations for Energy-Efficient 6G Communication Networks",
+          "abstract": "Due to the evolution of 6th generation (6G) communication networks, it has been witnessing an increasing need for ultra-high data rates, massive connection, low latency, and intelligence. However, some tasks need to be performed for fulfilling this demand through preserving the energy consumption. In this article, it is providing an extensive assessment of technological, computational, and architectural developments for optimizing energy efficiency during developing 6G communication networks. In context of architectural advancement, it is assessing intelligent reflecting surfaces, Green cell-free massive MIMO, and hierarchical edge-cloud computing architectures. They help decrease energy consumption during processing, device, and transmission, according to those architectures. The capabilities of AI-driven network management, energy-conscious resource allocation, and reinforcement learning optimization for optimizing energy efficiency in an effective manner through computing capabilities of AI have been described. The role of technological innovations like energy harvesting, integrated sensing and communication, ultra-low-power transceivers, and terahertz transmission in lowering operational network costs has been discussed too. In this review article, it is discussing THz wave communication and Green cell-free massive MIMO technology particularly.",
+          "corpus_topic": "T11458",
+          "url": "https://openalex.org/W7117737302",
+          "same_sentence": true,
+          "matching_sentences": [
+            "The role of technological innovations like energy harvesting, integrated sensing and communication, ultra-low-power transceivers, and terahertz transmission in lowering operational network costs has been discussed too."
+          ]
+        },
+        {
+          "id": "W7147458772",
+          "year": 2025,
+          "title": "Огляд схем NOMA для бездротових мереж 6G: сучасний стан, основні схеми, перспективи та безпека",
+          "abstract": "Система неортогонального множинного доступу NOMA (non-orthogonal multiple access), яка є ключовою схемою для шостого покоління (6G), революціонізує бездротовий зв’язок, забезпечуючи масове підключення, спектральну ефективність SE (spectral efficiency) та справедливість по відношенню до користувачів. Мультиплексування в області потужності та послідовне придушення перешкод SIC (successive interference cancellation) дозволяють NOMA підтримувати декількох користувачів в одному блоці часових і частотних ресурсів, на відміну від ортогонального множинного доступу OMA (orthogonal multiple access). Притаманна бездротовому зв’язку природа широкомовлення створює значні виклики для безпеки фізичного рівня PLS (physical layer security). Проаналізовані стратегії для поліпшення PLS при розгортанні NOMA включають безпечне формування променів, введення штучного шуму AN (artificial noise), реконфігуровані інтелектуальні поверхні RIS (reconfigurable intelligent surfaces) та кооперативне глушіння. У цьому дослідженні розглянуті передові методики PLS для NOMA в декількох операційних сценаріях, включаючи масові багатоканальні системи з багатоканальним входом і виходом M-MIMO (massive multiple-input multiple-output), повнодуплексну FD (full-duplex) релейну ретрансляцію, міліметрові хвилі (mmWave), RIS, автомобільний зв’язок та зв’язок за допомогою безпілотних літальних апаратів (БПЛА). В дослідженні розглянуті нові методики безпечного розподілу потужності та алгоритми сполучення користувачів у пари з використанням глибокого навчання DL (deep learning) та глибокого навчання з підкріпленням DRL (deep reinforcement learning). Це дослідження охоплює новаторські академічні розробки щодо того, як ці досягнення зменшують ризик прослуховування, забезпечують конфіденційність даних та покращують безпеку передачі в різних сценаріях згасання сигналу. Це дослідження показало, що безпечна NOMA може бути інтегрована з терагерцовим (ТГц) зв’язком, інтегрованим зондуванням та зв’язком ISAC (integrated sensing and communication), квантово-стійкими протоколами та енергоефективними зеленими парадигмами в 6G. У роботі досліджено RIS NOMA та DL NOMA в сценаріях підвищеної швидкості вузлів у часово-селективних каналах з затуханням Накагами-m та k–m. Це дослідження дає основу при побудові безпечних бездротових мереж з підтримкою NOMA. Скорочення за темою статті: AmBC (ambient backscatter) — зворотне розсіювання в навколишньому середовищі AN (artificial noise) — штучний шумBCE (binary cross-entropy) — BCGD (block coordinate gradient descent) — блоковий градієнтний спуск координатBi-LSTM (bidirectional long short-term memory) — двонаправлена довга короткочасна пам'ятьCAM (connected and automated mobility) — підключена та автоматизована мобільність CNN (convolutional neural network) — згорткова нейронна мережа CNN-AE (convolutional neural network–autoencoder) — C-NOMA (cooperative non-orthogonal multiple access) — кооперативний NOMACR (cognitive radio) — когнітивне радіоCRGAT (complex residual graph attention network) — складна мережа з урахуванням залишкових графівCSI (channel state information) — інформація про стан каналуDCMA (dense code multiple access) — DDPG (deep deterministic policy gradient) — глибокий детермінований градієнт стратегіїDL (deep learning) — глибоке навчання DRIS (dynamic reconfigurable intelligent surface) — динамічно реконфігурована інтелектуальна поверхняDRL (deep reinforcement learning) — глибоке навчання з підкріпленням DS (direct sequence) — пряма послідовність EE (energy efficiency) — енергоефективність EFOPA (energy-efficient and fair optimal power allocation) — Енергоефективний та справедливий алгоритм оптимального розподілу потужності EGNN (edge graph neural network) — EH (energy harvesting) — енергозбирання FAS (fluid antenna systems) — система флюїдних антен FH (frequency hopping) — скачкоподібна зміна частоти FSO (free space optics) — оптичний зв'язок у вільному просторіGAN (generative adversarial network) — генеративна суперечлива мережа GNN (graph neural network) — графова нейронна мережаGOCA (group orthogonal code access) — груповий ортогональний кодовий доступHAP (high-altitude platform) — висотна платформа IDMA (interleave division multiple access) — розділення з чергуванням та множинним доступомIIoT (industrial internet of things) — промисловий Інтернет речей IoT (internet of things) — Інтернет речейIRS (intelligent reflecting surface) — інтелектуальна відбиваюча поверхняISAC (integrated sensing and communication) — інтегроване зондування та зв'язок KPI (key performance indicator) — ключові показники ефективностіLDMA (location division multiple access) — множинний доступ з розподілом місця розташуванняLIS (large intelligent surface) — велика інтелектуальна поверхняLLM (large language model) — велика мовна модельLOS (line of sight) — лінія прямої видимості MA (multiple access) — множинний доступMDN (mixture density network) — мережа змішаної щільності MEC (mobile edge computing) — мобільні периферійні обчисленняMED (minimum-error discrimination) — розпізнавання з мінімальною похибкою Meta-DDPG — метанавчання з глибоким детермінованим градієнтом стратегії M-MIMO (massive multiple-input multiple-output) — масова багатоканальна система з багатоканальним входом і виходом mMTC (massive machine type communication) — масовий обмін даними між машинамиMUSA (multi-user shared access) — multi-user shared access NCMA (network-coded multiple access) — мережевий кодований множинний доступ NGMA (next-generation multiple access) — багатоканальний доступ систем наступного поколінняNGWN (next-generation wireless network) — бездротова мережа наступного покоління N-LOS (non-line of sight) — без прямої видимості NOCA (non-orthogonal coded access) — неортогональний кодований доступNOMA (non-orthogonal multiple access) — система неортогонального множинного доступу OFDMA (orthogonal frequency division multiple access) — ортогональний частотний поділ множинного доступуOMA (orthogonal multiple access) — ортогональний множинний доступOP (outage probability) — ймовірність відмовиORIS (optical reconfigurable intelligent surface) — оптично реконфігурована інтелектуальна поверхняPD-NOMA (power domain NOMA) — домен потужності низхідного каналуPLC (power line communication) — лінія електропередач PLS (physical layer security) — безпека фізичного рівняPON (passive optical network) — пасивна оптична мережа PSO (particle swarm optimization) — оптимізація рою частинок QAOA (quantum approximate optimization algorithm) — квантовий алгоритм наближеної оптимізаціїQLSTM (quantum long short-term memory) — квантова довга короткотривала пам'ятьQoS (quality of service) — якість обслуговування RIS (reconfigurable intelligent surfaces) — реконфігурована інтелектуальна поверхняRL (reinforcement learning) — навчання з підкріпленнямRNN (recurrent neural network) — рекурентна нейронна мережаRSMA (rate-splitting multiple access) — множинний доступ з розподілом місця розташуванняSAGIN (space-air-ground integrated network) — інтегрована мережа «космос-повітря-земля» SCMA (sparse code multiple access) — SCO (successive convex optimization) — послідовна опукла оптимізація S-DF (selective decode and forward) — протокол селективного декодування та пересиланняSDMA (space division multiple access) — множинний доступ з розділенням просторуSE (spectral efficiency) — спектральна ефективність SER (symbol error rate) — коефіцієнт символьних помилок SIC (successive interference cancellation) — послідовне придушення перешкод SICNet (selective inter-slice context network) — Метаселективна міжсегментна контекстна мережа S-LSTM (stacked long short-term memory) — стекова довга короткочасна пам'ятьSoDeMA (software defined multiple access) — програмно-визначений множинний доступSOP (secrecy outage probability) — ймовірність відмови секретностіSSMA (short-sequence-based spreading multiple access) — короткопослідовний розширений множинний доступ SSR (secure semantic rate) — безпечна семантична швидкість TAS (transmit antenna selection) — вибір передавальної антениTDL-C (tapped delay line type C) — канал 5G типу C з відгалуженою лінією затримкиTHz (terahertz communication) — терагерцовий зв'язок (ТГц)UAV (unmanned aerial vehicle) — безпілотний літальний апарат (БПЛА)UDAC (ultra-dense access channel) — архітектура надщільного каналу доступу UOWC (underwater optical wireless communication) — підводний оптичний бездротовий зв'язок URLLC (ultra-reliable low-latency communication) — надзвичайно надійна система зв'язку з низькою затримкою USD (unambiguous state discrimination) — однозначне розпізнавання стану V2I (vehicle-to-infrastructure) — система транспортний засіб-інфраструктураV2V (vehicle-to-vehicle) — система між транспортними засобамиV2X (vehicle-to-everything) — транспортний засіб до всього VLC (visible light communication) — зв'язок у видимому світліWPT (wireless power transfer) — бездротова передача енергіїZF (zero forcing) — примусове обнулення",
+          "corpus_topic": "T11458",
+          "url": "https://openalex.org/W7147458772",
+          "same_sentence": true,
+          "matching_sentences": [
+            "Система неортогонального множинного доступу NOMA (non-orthogonal multiple access), яка є ключовою схемою для шостого покоління (6G), революціонізує бездротовий зв’язок, забезпечуючи масове підключення, спектральну ефективність SE (spectral efficiency) та справедливість по відношенню до користувачів. Мультиплексування в області потужності та послідовне придушення перешкод SIC (successive interference cancellation) дозволяють NOMA підтримувати декількох користувачів в одному блоці часових і частотних ресурсів, на відміну від ортогонального множинного доступу OMA (orthogonal multiple access). Притаманна бездротовому зв’язку природа широкомовлення створює значні виклики для безпеки фізичного рівня PLS (physical layer security). Проаналізовані стратегії для поліпшення PLS при розгортанні NOMA включають безпечне формування променів, введення штучного шуму AN (artificial noise), реконфігуровані інтелектуальні поверхні RIS (reconfigurable intelligent surfaces) та кооперативне глушіння. У цьому дослідженні розглянуті передові методики PLS для NOMA в декількох операційних сценаріях, включаючи масові багатоканальні системи з багатоканальним входом і виходом M-MIMO (massive multiple-input multiple-output), повнодуплексну FD (full-duplex) релейну ретрансляцію, міліметрові хвилі (mmWave), RIS, автомобільний зв’язок та зв’язок за допомогою безпілотних літальних апаратів (БПЛА). В дослідженні розглянуті нові методики безпечного розподілу потужності та алгоритми сполучення користувачів у пари з використанням глибокого навчання DL (deep learning) та глибокого навчання з підкріпленням DRL (deep reinforcement learning). Це дослідження охоплює новаторські академічні розробки щодо того, як ці досягнення зменшують ризик прослуховування, забезпечують конфіденційність даних та покращують безпеку передачі в різних сценаріях згасання сигналу. Це дослідження показало, що безпечна NOMA може бути інтегрована з терагерцовим (ТГц) зв’язком, інтегрованим зондуванням та зв’язком ISAC (integrated sensing and communication), квантово-стійкими протоколами та енергоефективними зеленими парадигмами в 6G. У роботі досліджено RIS NOMA та DL NOMA в сценаріях підвищеної швидкості вузлів у часово-селективних каналах з затуханням Накагами-m та k–m. Це дослідження дає основу при побудові безпечних бездротових мереж з підтримкою NOMA. Скорочення за темою статті: AmBC (ambient backscatter) — зворотне розсіювання в навколишньому середовищі AN (artificial noise) — штучний шумBCE (binary cross-entropy) — BCGD (block coordinate gradient descent) — блоковий градієнтний спуск координатBi-LSTM (bidirectional long short-term memory) — двонаправлена довга короткочасна пам'ятьCAM (connected and automated mobility) — підключена та автоматизована мобільність CNN (convolutional neural network) — згорткова нейронна мережа CNN-AE (convolutional neural network–autoencoder) — C-NOMA (cooperative non-orthogonal multiple access) — кооперативний NOMACR (cognitive radio) — когнітивне радіоCRGAT (complex residual graph attention network) — складна мережа з урахуванням залишкових графівCSI (channel state information) — інформація про стан каналуDCMA (dense code multiple access) — DDPG (deep deterministic policy gradient) — глибокий детермінований градієнт стратегіїDL (deep learning) — глибоке навчання DRIS (dynamic reconfigurable intelligent surface) — динамічно реконфігурована інтелектуальна поверхняDRL (deep reinforcement learning) — глибоке навчання з підкріпленням DS (direct sequence) — пряма послідовність EE (energy efficiency) — енергоефективність EFOPA (energy-efficient and fair optimal power allocation) — Енергоефективний та справедливий алгоритм оптимального розподілу потужності EGNN (edge graph neural network) — EH (energy harvesting) — енергозбирання FAS (fluid antenna systems) — система флюїдних антен FH (frequency hopping) — скачкоподібна зміна частоти FSO (free space optics) — оптичний зв'язок у вільному просторіGAN (generative adversarial network) — генеративна суперечлива мережа GNN (graph neural network) — графова нейронна мережаGOCA (group orthogonal code access) — груповий ортогональний кодовий доступHAP (high-altitude platform) — висотна платформа IDMA (interleave division multiple access) — розділення з чергуванням та множинним доступомIIoT (industrial internet of things) — промисловий Інтернет речей IoT (internet of things) — Інтернет речейIRS (intelligent reflecting surface) — інтелектуальна відбиваюча поверхняISAC (integrated sensing and communication) — інтегроване зондування та зв'язок KPI (key performance indicator) — ключові показники ефективностіLDMA (location division multiple access) — множинний доступ з розподілом місця розташуванняLIS (large intelligent surface) — велика інтелектуальна поверхняLLM (large language model) — велика мовна модельLOS (line of sight) — лінія прямої видимості MA (multiple access) — множинний доступMDN (mixture density network) — мережа змішаної щільності MEC (mobile edge computing) — мобільні периферійні обчисленняMED (minimum-error discrimination) — розпізнавання з мінімальною похибкою Meta-DDPG — метанавчання з глибоким детермінованим градієнтом стратегії M-MIMO (massive multiple-input multiple-output) — масова багатоканальна система з багатоканальним входом і виходом mMTC (massive machine type communication) — масовий обмін даними між машинамиMUSA (multi-user shared access) — multi-user shared access NCMA (network-coded multiple access) — мережевий кодований множинний доступ NGMA (next-generation multiple access) — багатоканальний доступ систем наступного поколінняNGWN (next-generation wireless network) — бездротова мережа наступного покоління N-LOS (non-line of sight) — без прямої видимості NOCA (non-orthogonal coded access) — неортогональний кодований доступNOMA (non-orthogonal multiple access) — система неортогонального множинного доступу OFDMA (orthogonal frequency division multiple access) — ортогональний частотний поділ множинного доступуOMA (orthogonal multiple access) — ортогональний множинний доступOP (outage probability) — ймовірність відмовиORIS (optical reconfigurable intelligent surface) — оптично реконфігурована інтелектуальна поверхняPD-NOMA (power domain NOMA) — домен потужності низхідного каналуPLC (power line communication) — лінія електропередач PLS (physical layer security) — безпека фізичного рівняPON (passive optical network) — пасивна оптична мережа PSO (particle swarm optimization) — оптимізація рою частинок QAOA (quantum approximate optimization algorithm) — квантовий алгоритм наближеної оптимізаціїQLSTM (quantum long short-term memory) — квантова довга короткотривала пам'ятьQoS (quality of service) — якість обслуговування RIS (reconfigurable intelligent surfaces) — реконфігурована інтелектуальна поверхняRL (reinforcement learning) — навчання з підкріпленнямRNN (recurrent neural network) — рекурентна нейронна мережаRSMA (rate-splitting multiple access) — множинний доступ з розподілом місця розташуванняSAGIN (space-air-ground integrated network) — інтегрована мережа «космос-повітря-земля» SCMA (sparse code multiple access) — SCO (successive convex optimization) — послідовна опукла оптимізація S-DF (selective decode and forward) — протокол селективного декодування та пересиланняSDMA (space division multiple access) — множинний доступ з розділенням просторуSE (spectral efficiency) — спектральна ефективність SER (symbol error rate) — коефіцієнт символьних помилок SIC (successive interference cancellation) — послідовне придушення перешкод SICNet (selective inter-slice context network) — Метаселективна міжсегментна контекстна мережа S-LSTM (stacked long short-term memory) — стекова довга короткочасна пам'ятьSoDeMA (software defined multiple access) — програмно-визначений множинний доступSOP (secrecy outage probability) — ймовірність відмови секретностіSSMA (short-sequence-based spreading multiple access) — короткопослідовний розширений множинний доступ SSR (secure semantic rate) — безпечна семантична швидкість TAS (transmit antenna selection) — вибір передавальної антениTDL-C (tapped delay line type C) — канал 5G типу C з відгалуженою лінією затримкиTHz (terahertz communication) — терагерцовий зв'язок (ТГц)UAV (unmanned aerial vehicle) — безпілотний літальний апарат (БПЛА)UDAC (ultra-dense access channel) — архітектура надщільного каналу доступу UOWC (underwater optical wireless communication) — підводний оптичний бездротовий зв'язок URLLC (ultra-reliable low-latency communication) — надзвичайно надійна система зв'язку з низькою затримкою USD (unambiguous state discrimination) — однозначне розпізнавання стану V2I (vehicle-to-infrastructure) — система транспортний засіб-інфраструктураV2V (vehicle-to-vehicle) — система між транспортними засобамиV2X (vehicle-to-everything) — транспортний засіб до всього VLC (visible light communication) — зв'язок у видимому світліWPT (wireless power transfer) — бездротова передача енергіїZF (zero forcing) — примусове обнулення"
+          ]
+        }
+      ],
+      "prior_count": 0,
+      "window_count": 16,
+      "same_sentence_count": 12
+    }
+  ]
+}

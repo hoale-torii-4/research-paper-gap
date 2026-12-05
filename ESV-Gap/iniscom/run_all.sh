@@ -18,6 +18,7 @@ $PY gaps.py --tag vocab2013 --vocab-year 2013
 $PY ablation.py
 $PY extra.py
 $PY subsets.py
+$PY temporal.py
 $PY audit_examples.py
 $PY verify_revision.py
 echo ALL_DONE

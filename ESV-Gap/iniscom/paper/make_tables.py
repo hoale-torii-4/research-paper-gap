@@ -318,3 +318,30 @@ for tid, n in sorted(stats["per_topic"].items(), key=lambda x: -x[1]):
 tp += [r"\midrule", f" & Total & {stats['works']:,}" + r"\\", r"\bottomrule", r"\end{tabular}"]
 (TAB / "topics.tex").write_text("\n".join(tp), encoding="utf-8")
 (TAB / "macros.tex").write_text("\n".join(rf"\newcommand{{\{k}}}{{{v}}}" for k, v in macros.items()), encoding="utf-8")
+
+# ------------------------------------------------------------- temporal features (camera-ready, R1.3)
+tf = json.load(open(OUT / "temporal.json", encoding="utf-8"))
+TFN = {"base (7 features)": "Seven features (main model)", "+ short_growth": "+ one-year growth",
+       "+ acceleration": "+ growth acceleration", "+ age": "+ concept age",
+       "+ cn_growth": "+ common-neighbour growth", "+ all temporal": "+ all four groups",
+       "temporal only": "Temporal features only"}
+tt = [r"\begin{tabular}{l" + "c" * len(CUT) + "ccc}", r"\toprule",
+      "Feature set & " + " & ".join(CUT) + r" & AUC & AP & CI${>}0$ / ${<}0$\\", r"\midrule"]
+for k, lab in TFN.items():
+    e = tf["sets"][k]
+    ci = "--" if "ci_cluster_minus_base" not in e else f"{e['ci_excludes_zero_positive']} / {e['ci_excludes_zero_negative']}"
+    tt.append(f"{lab} & " + " & ".join(f"{a:.3f}" for a in e["auc_by_cutoff"])
+              + f" & {e['auc']:.3f} & {e['ap']:.3f} & {ci}" + r"\\")
+    if k in ("base (7 features)", "+ all temporal"):
+        tt.append(r"\midrule")
+tt += [r"\bottomrule", r"\end{tabular}"]
+(TAB / "temporal.tex").write_text("\n".join(tt), encoding="utf-8")
+mac("tfShortAUC", f"{tf['sets']['+ short_growth']['auc']:.3f}")
+mac("tfAllAUC", f"{tf['sets']['+ all temporal']['auc']:.3f}")
+mac("tfAgeAUC", f"{tf['sets']['+ age']['auc']:.3f}")
+mac("tfCnAUC", f"{tf['sets']['+ cn_growth']['auc']:.3f}")
+mac("tfAccAUC", f"{tf['sets']['+ acceleration']['auc']:.3f}")
+mac("tfGbmAUC", f"{tf['gbm_all_temporal']['auc']:.3f}")
+mac("tfOnlyAUC", f"{tf['sets']['temporal only']['auc']:.3f}")
+mac("tfShortLast", f"{tf['sets']['+ short_growth']['auc_by_cutoff'][-1]:.3f}")
+(TAB / "macros.tex").write_text("\n".join(rf"\newcommand{{\{k}}}{{{v}}}" for k, v in macros.items()), encoding="utf-8")

@@ -1,0 +1,270 @@
+{
+ "all": {
+  "auc": 0.8090502113272888,
+  "ap": 0.5243134322052407,
+  "auc_by_cutoff": [
+   0.7342557868873658,
+   0.7682402307894047,
+   0.8634067952249771,
+   0.8702980324074074
+  ]
+ },
+ "-expected,min_occ": {
+  "auc": 0.7028401320538556,
+  "ap": 0.3747509827451658,
+  "auc_by_cutoff": [
+   0.6245774140510982,
+   0.6967479674796748,
+   0.7572696663605754,
+   0.732765480324074
+  ]
+ },
+ "-growth": {
+  "auc": 0.7286830085990439,
+  "ap": 0.38658835958289894,
+  "auc_by_cutoff": [
+   0.6620051356893463,
+   0.6830055074744295,
+   0.7878022650749924,
+   0.7819191261574074
+  ]
+ },
+ "-profile_cos": {
+  "auc": 0.8019399982608025,
+  "ap": 0.5143889929308816,
+  "auc_by_cutoff": [
+   0.72684783211099,
+   0.7599790191450302,
+   0.8596954392408938,
+   0.8612377025462964
+  ]
+ },
+ "-recent_cos": {
+  "auc": 0.8097122549898373,
+  "ap": 0.5254309267460386,
+  "auc_by_cutoff": [
+   0.736047736047736,
+   0.7693941778127458,
+   0.863253749617386,
+   0.8701533564814814
+  ]
+ },
+ "-semantic": {
+  "auc": 0.8113838372587361,
+  "ap": 0.5257029250154905,
+  "auc_by_cutoff": [
+   0.7417561101771628,
+   0.769577760293732,
+   0.8635598408325681,
+   0.8706416377314815
+  ]
+ },
+ "only growth": {
+  "auc": 0.7015127551728324,
+  "ap": 0.36365977584691606,
+  "auc_by_cutoff": [
+   0.6463763832184884,
+   0.6995803829006033,
+   0.7484695439240894,
+   0.7116247106481481
+  ]
+ },
+ "only popularity": {
+  "auc": 0.6366208517260873,
+  "ap": 0.29722390058707615,
+  "auc_by_cutoff": [
+   0.6335463967042914,
+   0.5897849462365592,
+   0.6918044077134986,
+   0.63134765625
+  ]
+ },
+ "examples": {
+  "T": 2022,
+  "n": 560,
+  "top": [
+   {
+    "pair": [
+     "RIS",
+     "semantic communication"
+    ],
+    "future_co": 26,
+    "filled": 1,
+    "rank": 1
+   },
+   {
+    "pair": [
+     "RIS",
+     "autonomous network"
+    ],
+    "future_co": 7,
+    "filled": 1,
+    "rank": 2
+   },
+   {
+    "pair": [
+     "RIS",
+     "smart home"
+    ],
+    "future_co": 8,
+    "filled": 1,
+    "rank": 3
+   },
+   {
+    "pair": [
+     "RIS",
+     "smart agriculture"
+    ],
+    "future_co": 5,
+    "filled": 1,
+    "rank": 4
+   },
+   {
+    "pair": [
+     "intrusion detection",
+     "semantic communication"
+    ],
+    "future_co": 0,
+    "filled": 0,
+    "rank": 5
+   },
+   {
+    "pair": [
+     "ISAC",
+     "wireless power transfer"
+    ],
+    "future_co": 16,
+    "filled": 1,
+    "rank": 6
+   },
+   {
+    "pair": [
+     "physical layer security",
+     "semantic communication"
+    ],
+    "future_co": 9,
+    "filled": 1,
+    "rank": 7
+   },
+   {
+    "pair": [
+     "RIS",
+     "wearable"
+    ],
+    "future_co": 0,
+    "filled": 0,
+    "rank": 8
+   },
+   {
+    "pair": [
+     "age of information",
+     "digital twin"
+    ],
+    "future_co": 28,
+    "filled": 1,
+    "rank": 9
+   },
+   {
+    "pair": [
+     "cognitive radio",
+     "semantic communication"
+    ],
+    "future_co": 7,
+    "filled": 1,
+    "rank": 10
+   }
+  ],
+  "bottom": [
+   {
+    "pair": [
+     "DOA estimation",
+     "supply chain"
+    ],
+    "future_co": 0,
+    "filled": 0,
+    "rank": 560
+   },
+   {
+    "pair": [
+     "DOA estimation",
+     "body area network"
+    ],
+    "future_co": 1,
+    "filled": 0,
+    "rank": 559
+   },
+   {
+    "pair": [
+     "NFV",
+     "hardware security"
+    ],
+    "future_co": 0,
+    "filled": 0,
+    "rank": 558
+   },
+   {
+    "pair": [
+     "quantum communication",
+     "supply chain"
+    ],
+    "future_co": 0,
+    "filled": 0,
+    "rank": 557
+   },
+   {
+    "pair": [
+     "DOA estimation",
+     "NFV"
+    ],
+    "future_co": 0,
+    "filled": 0,
+    "rank": 556
+   },
+   {
+    "pair": [
+     "body area network",
+     "quantum communication"
+    ],
+    "future_co": 0,
+    "filled": 0,
+    "rank": 555
+   },
+   {
+    "pair": [
+     "O-RAN",
+     "hardware security"
+    ],
+    "future_co": 0,
+    "filled": 0,
+    "rank": 554
+   },
+   {
+    "pair": [
+     "O-RAN",
+     "supply chain"
+    ],
+    "future_co": 0,
+    "filled": 0,
+    "rank": 553
+   },
+   {
+    "pair": [
+     "fault diagnosis",
+     "hardware security"
+    ],
+    "future_co": 0,
+    "filled": 0,
+    "rank": 552
+   },
+   {
+    "pair": [
+     "body area network",
+     "hardware security"
+    ],
+    "future_co": 0,
+    "filled": 0,
+    "rank": 551
+   }
+  ]
+ }
+}

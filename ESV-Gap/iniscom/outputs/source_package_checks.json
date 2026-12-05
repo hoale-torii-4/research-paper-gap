@@ -1,0 +1,12 @@
+{
+  "status": "passed",
+  "archive_sha256": "193ab47d1ce2973f05f553cff013ccc491ee7b4ff27f8bcaf567267553687ae9",
+  "archive_members": 23,
+  "extracted_files_match_archive": true,
+  "named_author_branch_removed": true,
+  "recompiled_pages": 16,
+  "pdf_text_identical_to_submission": true,
+  "geometry_identical": true,
+  "no_undefined_references_or_box_warnings": true,
+  "references_retain_normal_author_citations": true
+}

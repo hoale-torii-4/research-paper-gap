@@ -5,3 +5,8 @@ paper/*.log
 paper/*.blg
 paper/*.out
 paper/*.toc
+
+# released artifacts: result JSONs and paper-level evidence traces (logs stay ignored)
+!outputs/
+outputs/*
+!outputs/*.json
