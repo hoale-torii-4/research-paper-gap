@@ -1,0 +1,89 @@
+{
+  "status": "passed",
+  "snapshot_works": 194221,
+  "concepts": 90,
+  "cutoffs": [
+    {
+      "cutoff": 2019,
+      "gaps": 540,
+      "train_rows": 1571,
+      "last_training_cutoff": 2016,
+      "last_training_outcome_year": 2019,
+      "recomputed_nonrandom_methods": 9,
+      "future_count_perturbation": "passed"
+    },
+    {
+      "cutoff": 2020,
+      "gaps": 503,
+      "train_rows": 1974,
+      "last_training_cutoff": 2017,
+      "last_training_outcome_year": 2020,
+      "recomputed_nonrandom_methods": 9,
+      "future_count_perturbation": "passed"
+    },
+    {
+      "cutoff": 2021,
+      "gaps": 462,
+      "train_rows": 2356,
+      "last_training_cutoff": 2018,
+      "last_training_outcome_year": 2021,
+      "recomputed_nonrandom_methods": 9,
+      "future_count_perturbation": "passed"
+    },
+    {
+      "cutoff": 2022,
+      "gaps": 560,
+      "train_rows": 2896,
+      "last_training_cutoff": 2019,
+      "last_training_outcome_year": 2022,
+      "recomputed_nonrandom_methods": 9,
+      "future_count_perturbation": "passed"
+    }
+  ],
+  "subset_draws_verified": 20,
+  "case_counts": [
+    {
+      "pair": [
+        "RIS",
+        "semantic communication"
+      ],
+      "joint_mentions": 26,
+      "same_sentence": 23
+    },
+    {
+      "pair": [
+        "age of information",
+        "digital twin"
+      ],
+      "joint_mentions": 28,
+      "same_sentence": 15
+    },
+    {
+      "pair": [
+        "ISAC",
+        "wireless power transfer"
+      ],
+      "joint_mentions": 16,
+      "same_sentence": 12
+    }
+  ],
+  "corpus_references_verified": 6,
+  "citation_keys_defined": 22,
+  "aa_positive_pointwise_intervals": 3,
+  "scope": "Consistency and count separation; not independent label or utility validation",
+  "sha256": {
+    "data/index.npz": "c0ac819dc173b94c1bd72d5c9fbc06caade9e69fdf7baa597ef0bf9fc981d088",
+    "data/semantic.npy": "4cda3dd14dfc17f524d2e11f4937f145793058efdb4439a0950a7735ae263815",
+    "src/lexicon.py": "6636ca992d9d022956bf297e9250f9639b4c315266fb0cf96cc0cc5ea8e20687",
+    "src/gaps.py": "34b1a87711136d6ec660637fe2f581a5b8b843031dc8062d54afd651fb0e8a69",
+    "src/subsets.py": "765c8d3dfa8e8df11795c9a0dc3e9c2700f1b60ad28f78f0e6e0ac67f6d7900a",
+    "src/audit_examples.py": "66c6c402f68c52e2138cbadf33bfc37cdccea82edb1cb07c4ff909c5e0e870c3",
+    "src/verify_revision.py": "5d2367de31d1b98247464f4067b51af482c587ede16b63ed0434e5a686495c97",
+    "paper/main.tex": "c60b42dab6f81c1b68d0e6ecde804b12db84ae2decc5108057641253b574d570",
+    "paper/references.bib": "1f6757529120663ec0581109364e3c6f8685c57ab63e0dc32864bf97a63f69eb",
+    "outputs/results_main.json": "525f6fe2de8865314e98113e42d6a5be13f23982265c2a33064feb253dfa243c",
+    "outputs/subsets.json": "d4da23801933519b0e24236c655af076700c22e6bb6ccf600cf7ccce488f8b28",
+    "outputs/example_evidence.json": "b6cd8e03aead3625b5fec5be7923bf5401548de5d12efef049dfcf3f06621227",
+    "outputs/reference_metadata.json": "87da7eadf739453555e706a207133f05efbbc29dd539be8b6d4ecba6598f73fa"
+  }
+}

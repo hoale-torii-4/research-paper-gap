@@ -1,0 +1,858 @@
+{
+  "checked_on": "2026-10-30",
+  "records": [
+    {
+      "bibkey": "du2023sensing",
+      "openalex_id": "W4382119085",
+      "source": "https://api.crossref.org/works/10.1109/JSAC.2023.3288231",
+      "metadata": {
+        "DOI": "10.1109/jsac.2023.3288231",
+        "title": [
+          "Semantic Communications for Wireless Sensing: RIS-Aided Encoding and Self-Supervised Decoding"
+        ],
+        "author": [
+          {
+            "ORCID": "https://orcid.org/0000-0002-8220-6525",
+            "authenticated-orcid": false,
+            "given": "Hongyang",
+            "family": "Du",
+            "sequence": "first",
+            "affiliation": [
+              {
+                "name": "Nanyang Technological University",
+                "place": [
+                  "Jurong West, Singapore"
+                ]
+              }
+            ],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "given": "Jiacheng",
+            "family": "Wang",
+            "sequence": "additional",
+            "affiliation": [
+              {
+                "name": "Nanyang Technological University",
+                "place": [
+                  "Jurong West, Singapore"
+                ]
+              }
+            ],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "ORCID": "https://orcid.org/0000-0002-7442-7416",
+            "authenticated-orcid": false,
+            "given": "Dusit",
+            "family": "Niyato",
+            "sequence": "additional",
+            "affiliation": [
+              {
+                "name": "Nanyang Technological University",
+                "place": [
+                  "Jurong West, Singapore"
+                ]
+              }
+            ],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "ORCID": "https://orcid.org/0000-0002-8218-3490",
+            "authenticated-orcid": false,
+            "given": "Jiawen",
+            "family": "Kang",
+            "sequence": "additional",
+            "affiliation": [
+              {
+                "name": "Guangdong University of Technology",
+                "place": [
+                  "Guangdong, China"
+                ]
+              }
+            ],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "ORCID": "https://orcid.org/0000-0002-4440-941X",
+            "authenticated-orcid": false,
+            "given": "Zehui",
+            "family": "Xiong",
+            "sequence": "additional",
+            "affiliation": [
+              {
+                "name": "Singapore University of Technology and Design",
+                "place": [
+                  "Tampines, Singapore"
+                ]
+              }
+            ],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "ORCID": "https://orcid.org/0000-0002-3840-1753",
+            "authenticated-orcid": false,
+            "given": "Junshan",
+            "family": "Zhang",
+            "sequence": "additional",
+            "affiliation": [
+              {
+                "name": "University of California at Davis",
+                "place": [
+                  "Davis, CA, USA"
+                ],
+                "department": [
+                  "Department of Electrical and Computer Engineering"
+                ]
+              }
+            ],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "ORCID": "https://orcid.org/0000-0002-4140-287X",
+            "authenticated-orcid": false,
+            "given": "Xuemin",
+            "family": "Shen",
+            "sequence": "additional",
+            "affiliation": [
+              {
+                "name": "University of Waterloo",
+                "place": [
+                  "Waterloo, Canada"
+                ],
+                "department": [
+                  "Department of Electrical and Computer Engineering"
+                ]
+              }
+            ],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          }
+        ],
+        "container-title": [
+          "IEEE Journal on Selected Areas in Communications"
+        ],
+        "volume": "41",
+        "issue": "8",
+        "page": "2547-2562",
+        "published": {
+          "date-parts": [
+            [
+              2023,
+              8
+            ]
+          ]
+        },
+        "published-print": {
+          "date-parts": [
+            [
+              2023,
+              8
+            ]
+          ]
+        },
+        "URL": "https://doi.org/10.1109/jsac.2023.3288231",
+        "link": [
+          {
+            "URL": "https://ieeexplore.ieee.org/ielam/49/10209075/10163877-aam.pdf",
+            "content-type": "application/pdf",
+            "content-version": "am",
+            "intended-application": "syndication"
+          },
+          {
+            "URL": "http://xplorestaging.ieee.org/ielx7/49/10209075/10163877.pdf?arnumber=10163877",
+            "content-type": "unspecified",
+            "content-version": "vor",
+            "intended-application": "similarity-checking"
+          }
+        ]
+      }
+    },
+    {
+      "bibkey": "huang2024beamforming",
+      "openalex_id": "W4401113937",
+      "source": "https://api.crossref.org/works/10.1109/TVT.2024.3435754",
+      "metadata": {
+        "DOI": "10.1109/tvt.2024.3435754",
+        "title": [
+          "Joint Active and Passive Beamforming for RIS-Aided Semantic Communication"
+        ],
+        "author": [
+          {
+            "ORCID": "https://orcid.org/0009-0005-3621-1349",
+            "authenticated-orcid": false,
+            "given": "Yinuo",
+            "family": "Huang",
+            "sequence": "first",
+            "affiliation": [
+              {
+                "name": "National Key Laboratory of Wireless Communications, University of Electronic Science and Technology of China, Chengdu, China"
+              }
+            ],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "ORCID": "https://orcid.org/0000-0002-7933-9132",
+            "authenticated-orcid": false,
+            "given": "Chang",
+            "family": "Cai",
+            "sequence": "additional",
+            "affiliation": [
+              {
+                "name": "Department of Information Engineering, The Chinese University of Hong Kong, Hong Kong"
+              }
+            ],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "ORCID": "https://orcid.org/0000-0002-0433-6535",
+            "authenticated-orcid": false,
+            "given": "Xiaojun",
+            "family": "Yuan",
+            "sequence": "additional",
+            "affiliation": [
+              {
+                "name": "National Key Laboratory of Wireless Communications, University of Electronic Science and Technology of China, Chengdu, China"
+              }
+            ],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "ORCID": "https://orcid.org/0000-0002-7304-6849",
+            "authenticated-orcid": false,
+            "given": "Ying-Jun Angela",
+            "family": "Zhang",
+            "sequence": "additional",
+            "affiliation": [
+              {
+                "name": "Department of Information Engineering, The Chinese University of Hong Kong, Hong Kong"
+              }
+            ],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          }
+        ],
+        "container-title": [
+          "IEEE Transactions on Vehicular Technology"
+        ],
+        "volume": "73",
+        "issue": "12",
+        "page": "19815-19820",
+        "published": {
+          "date-parts": [
+            [
+              2024,
+              12
+            ]
+          ]
+        },
+        "published-print": {
+          "date-parts": [
+            [
+              2024,
+              12
+            ]
+          ]
+        },
+        "URL": "https://doi.org/10.1109/tvt.2024.3435754",
+        "link": [
+          {
+            "URL": "http://xplorestaging.ieee.org/ielx8/25/10807699/10614888.pdf?arnumber=10614888",
+            "content-type": "unspecified",
+            "content-version": "vor",
+            "intended-application": "similarity-checking"
+          }
+        ]
+      }
+    },
+    {
+      "bibkey": "li2024satisfaction",
+      "openalex_id": "W4387831770",
+      "source": "https://api.crossref.org/works/10.1109/TNET.2023.3324704",
+      "metadata": {
+        "DOI": "10.1109/tnet.2023.3324704",
+        "title": [
+          "AoI-Aware User Service Satisfaction Enhancement in Digital Twin-Empowered Edge Computing"
+        ],
+        "author": [
+          {
+            "ORCID": "https://orcid.org/0000-0002-7027-5574",
+            "authenticated-orcid": false,
+            "given": "Jing",
+            "family": "Li",
+            "sequence": "first",
+            "affiliation": [
+              {
+                "name": "Department of Computing, The Hong Kong Polytechnic University, Hong Kong, China"
+              }
+            ],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "ORCID": "https://orcid.org/0000-0001-9831-2202",
+            "authenticated-orcid": false,
+            "given": "Song",
+            "family": "Guo",
+            "sequence": "additional",
+            "affiliation": [
+              {
+                "name": "Department of Computer Science and Engineering, The Hong Kong University of Science and Technology, Hong Kong, China"
+              }
+            ],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "ORCID": "https://orcid.org/0000-0002-8207-6740",
+            "authenticated-orcid": false,
+            "given": "Weifa",
+            "family": "Liang",
+            "sequence": "additional",
+            "affiliation": [
+              {
+                "name": "Department of Computer Science, City University of Hong Kong, Hong Kong, China"
+              }
+            ],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "ORCID": "https://orcid.org/0000-0002-9318-1482",
+            "authenticated-orcid": false,
+            "given": "Jianping",
+            "family": "Wang",
+            "sequence": "additional",
+            "affiliation": [
+              {
+                "name": "Department of Computer Science, City University of Hong Kong, Hong Kong, China"
+              }
+            ],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "ORCID": "https://orcid.org/0000-0003-2034-0371",
+            "authenticated-orcid": false,
+            "given": "Quan",
+            "family": "Chen",
+            "sequence": "additional",
+            "affiliation": [
+              {
+                "name": "School of Computers, Guangdong University of Technology, Guangzhou, China"
+              }
+            ],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "ORCID": "https://orcid.org/0000-0001-5438-1468",
+            "authenticated-orcid": false,
+            "given": "Zichuan",
+            "family": "Xu",
+            "sequence": "additional",
+            "affiliation": [
+              {
+                "name": "School of Software, Dalian University of Technology, Dalian, China"
+              }
+            ],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "ORCID": "https://orcid.org/0000-0002-8396-6825",
+            "authenticated-orcid": false,
+            "given": "Wenzheng",
+            "family": "Xu",
+            "sequence": "additional",
+            "affiliation": [
+              {
+                "name": "College of Computer Science, Sichuan University, Chengdu, China"
+              }
+            ],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          }
+        ],
+        "container-title": [
+          "IEEE/ACM Transactions on Networking"
+        ],
+        "volume": "32",
+        "issue": "2",
+        "page": "1677-1690",
+        "published": {
+          "date-parts": [
+            [
+              2024,
+              4
+            ]
+          ]
+        },
+        "published-print": {
+          "date-parts": [
+            [
+              2024,
+              4
+            ]
+          ]
+        },
+        "URL": "https://doi.org/10.1109/tnet.2023.3324704",
+        "link": [
+          {
+            "URL": "http://xplorestaging.ieee.org/ielx7/90/10505042/10289645.pdf?arnumber=10289645",
+            "content-type": "unspecified",
+            "content-version": "vor",
+            "intended-application": "similarity-checking"
+          }
+        ]
+      }
+    },
+    {
+      "bibkey": "li2024query",
+      "openalex_id": "W4396667043",
+      "source": "https://api.crossref.org/works/10.1109/TNET.2024.3395709",
+      "metadata": {
+        "DOI": "10.1109/tnet.2024.3395709",
+        "title": [
+          "AoI-Aware, Digital Twin-Empowered IoT Query Services in Mobile Edge Computing"
+        ],
+        "author": [
+          {
+            "ORCID": "https://orcid.org/0000-0002-7027-5574",
+            "authenticated-orcid": false,
+            "given": "Jing",
+            "family": "Li",
+            "sequence": "first",
+            "affiliation": [
+              {
+                "name": "Department of Computer Science, City University of Hong Kong, Hong Kong, China"
+              }
+            ],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "ORCID": "https://orcid.org/0000-0001-9831-2202",
+            "authenticated-orcid": false,
+            "given": "Song",
+            "family": "Guo",
+            "sequence": "additional",
+            "affiliation": [
+              {
+                "name": "Department of Computer Science and Engineering, The Hong Kong University of Science and Technology, Hong Kong, China"
+              }
+            ],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "ORCID": "https://orcid.org/0000-0002-8207-6740",
+            "authenticated-orcid": false,
+            "given": "Weifa",
+            "family": "Liang",
+            "sequence": "additional",
+            "affiliation": [
+              {
+                "name": "Department of Computer Science, City University of Hong Kong, Hong Kong, China"
+              }
+            ],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "ORCID": "https://orcid.org/0000-0002-3472-1717",
+            "authenticated-orcid": false,
+            "given": "Jie",
+            "family": "Wu",
+            "sequence": "additional",
+            "affiliation": [
+              {
+                "name": "Department of Computer and Information Sciences, Temple University, Philadelphia, PA, USA"
+              }
+            ],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "ORCID": "https://orcid.org/0000-0003-2034-0371",
+            "authenticated-orcid": false,
+            "given": "Quan",
+            "family": "Chen",
+            "sequence": "additional",
+            "affiliation": [
+              {
+                "name": "School of Computer, Guangdong University of Technology, Guangzhou, China"
+              }
+            ],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "ORCID": "https://orcid.org/0000-0001-5438-1468",
+            "authenticated-orcid": false,
+            "given": "Zichuan",
+            "family": "Xu",
+            "sequence": "additional",
+            "affiliation": [
+              {
+                "name": "School of Software, Dalian University of Technology, Dalian, China"
+              }
+            ],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "ORCID": "https://orcid.org/0000-0002-8396-6825",
+            "authenticated-orcid": false,
+            "given": "Wenzheng",
+            "family": "Xu",
+            "sequence": "additional",
+            "affiliation": [
+              {
+                "name": "College of Computer Science, Sichuan University, Chengdu, China"
+              }
+            ],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "ORCID": "https://orcid.org/0000-0002-9318-1482",
+            "authenticated-orcid": false,
+            "given": "Jianping",
+            "family": "Wang",
+            "sequence": "additional",
+            "affiliation": [
+              {
+                "name": "Department of Computer Science, City University of Hong Kong, Hong Kong, China"
+              }
+            ],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          }
+        ],
+        "container-title": [
+          "IEEE/ACM Transactions on Networking"
+        ],
+        "volume": "32",
+        "issue": "4",
+        "page": "3636-3650",
+        "published": {
+          "date-parts": [
+            [
+              2024,
+              8
+            ]
+          ]
+        },
+        "published-print": {
+          "date-parts": [
+            [
+              2024,
+              8
+            ]
+          ]
+        },
+        "URL": "https://doi.org/10.1109/tnet.2024.3395709",
+        "link": [
+          {
+            "URL": "http://xplorestaging.ieee.org/ielx7/90/10640200/10520335.pdf?arnumber=10520335",
+            "content-type": "unspecified",
+            "content-version": "vor",
+            "intended-application": "similarity-checking"
+          }
+        ]
+      }
+    },
+    {
+      "bibkey": "cui2024swipt",
+      "openalex_id": "W4393955155",
+      "source": "https://api.crossref.org/works/10.23977/jeis.2024.090113",
+      "metadata": {
+        "DOI": "10.23977/jeis.2024.090113",
+        "title": [
+          "Communication and sensing performance study of NOMA-ISAC system with IRS-assisted SWIPT"
+        ],
+        "container-title": [
+          "Journal of Electronics and Information Science"
+        ],
+        "volume": "9",
+        "issue": "1",
+        "published": {
+          "date-parts": [
+            [
+              2024
+            ]
+          ]
+        },
+        "published-print": {
+          "date-parts": [
+            [
+              2024
+            ]
+          ]
+        },
+        "published-online": {
+          "date-parts": [
+            [
+              2024
+            ]
+          ]
+        },
+        "URL": "https://doi.org/10.23977/jeis.2024.090113",
+        "link": [
+          {
+            "URL": "https://www.clausiuspress.com/assets/default/article/2024/04/04/article_1712248081.pdf",
+            "content-type": "unspecified",
+            "content-version": "vor",
+            "intended-application": "similarity-checking"
+          }
+        ]
+      }
+    },
+    {
+      "bibkey": "yaswanth2025swipt",
+      "openalex_id": "W4407690662",
+      "source": "https://api.crossref.org/works?query.title=Active+and+STAR-RIS-Assisted+MIMO+ISAC+Systems+With+SWIPT&rows=1",
+      "metadata": {
+        "DOI": "10.1109/tccn.2025.3543405",
+        "title": [
+          "Active and STAR-RIS-Assisted MIMO ISAC Systems With SWIPT"
+        ],
+        "author": [
+          {
+            "given": "Jetti",
+            "family": "Yaswanth",
+            "sequence": "first",
+            "affiliation": [
+              {
+                "name": "Institute of Communications Engineering, National Sun Yat-sen University, Kaohsiung, Taiwan"
+              }
+            ],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "ORCID": "https://orcid.org/0000-0001-8469-8263",
+            "authenticated-orcid": false,
+            "given": "Prajwalita",
+            "family": "Saikia",
+            "sequence": "additional",
+            "affiliation": [
+              {
+                "name": "Institute of Communications Engineering, National Sun Yat-sen University, Kaohsiung, Taiwan"
+              }
+            ],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "ORCID": "https://orcid.org/0000-0001-9028-4518",
+            "authenticated-orcid": false,
+            "given": "Keshav",
+            "family": "Singh",
+            "sequence": "additional",
+            "affiliation": [
+              {
+                "name": "Institute of Communications Engineering, National Sun Yat-sen University, Kaohsiung, Taiwan"
+              }
+            ],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "ORCID": "https://orcid.org/0000-0003-1013-7046",
+            "authenticated-orcid": false,
+            "given": "Yun",
+            "family": "Hee Kim",
+            "sequence": "additional",
+            "affiliation": [
+              {
+                "name": "Department of Electronic Engineering, Department of Electronics and Information Convergence Engineering, Kyung Hee University, Yongin, South Korea"
+              }
+            ],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          },
+          {
+            "ORCID": "https://orcid.org/0000-0002-4703-4836",
+            "authenticated-orcid": false,
+            "given": "Trung Q.",
+            "family": "Duong",
+            "sequence": "additional",
+            "affiliation": [
+              {
+                "name": "Faculty of Engineering and Applied Science, Memorial University, St. John&#x2019;s, NL, Canada"
+              }
+            ],
+            "role": [
+              {
+                "vocabulary": "crossref",
+                "role": "author"
+              }
+            ]
+          }
+        ],
+        "container-title": [
+          "IEEE Transactions on Cognitive Communications and Networking"
+        ],
+        "volume": "11",
+        "issue": "6",
+        "page": "3842-3858",
+        "published": {
+          "date-parts": [
+            [
+              2025,
+              12
+            ]
+          ]
+        },
+        "published-print": {
+          "date-parts": [
+            [
+              2025,
+              12
+            ]
+          ]
+        },
+        "URL": "https://doi.org/10.1109/tccn.2025.3543405",
+        "link": [
+          {
+            "URL": "http://xplorestaging.ieee.org/ielx8/6687307/11288933/10891707.pdf?arnumber=10891707",
+            "content-type": "unspecified",
+            "content-version": "vor",
+            "intended-application": "similarity-checking"
+          }
+        ]
+      }
+    }
+  ]
+}

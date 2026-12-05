@@ -57,7 +57,9 @@ Finding open problems is a routine step of research planning. Survey papers on 6
 
 To study this question, we freeze counts at a publication-year cutoff, list concept pairs with no detected joint mentions, and check which pairs meet a co-occurrence threshold within a three-year window. This formulates gap persistence as an application of temporal link prediction~\cite{liben2007link,krenn2023forecasting} using lexical co-occurrence proxies.
 
-We use two terms in a deliberately narrow sense. A \emph{structural gap} is an established concept pair with no detected joint mention in the selected corpus, and its \emph{closure} is a threshold number of subsequent papers mentioning both concepts. Such mentions indicate co-occurrence activity that can motivate closer inspection, though they do not by themselves prove deep technical integration or problem resolution. Our contributions are as follows.
+We use two terms in a deliberately narrow sense. A \emph{structural gap} is an established concept pair with no detected joint mention in the selected corpus, and its \emph{closure} is a threshold number of subsequent papers mentioning both concepts. Such mentions indicate co-occurrence activity that can motivate closer inspection, though they do not by themselves prove deep technical integration or problem resolution.
+
+The study differs from prior literature-based discovery and link-prediction work in what it asks rather than in its algorithm. Those methods rank pairs by how likely a new link is; we ask how long a missing combination stays missing, and whether the same scores that gap-finding tools use to call a combination ``striking'' or ``novel'' instead mark it as about to close. We answer this for a 6G and IoT vocabulary with a strictly publication-year-separated protocol, dependence-aware uncertainty and paper-level traces of individual closures. Our contributions are as follows.
 \begin{itemize}
 \item \textbf{A temporal benchmark for 6G and IoT.} \bench{} contains \nWorks{} papers from \nTopics{} OpenAlex topics~\cite{priem2022openalex}, tagged with \nConcepts{} concepts derived from the INISCOM 2027 topic list, with yearly concept and pair counts from 2010 to 2025.
 \item \textbf{A measurement of how fast gaps close.} Between \fillMin{}\% and \fillMax{}\% of the gaps open at a cutoff are filled within three years, and the gaps that classic rankings place first (the largest expected co-occurrence) are filled more often than the rest.
@@ -81,7 +83,7 @@ We use two terms in a deliberately narrow sense. A \emph{structural gap} is an e
 
 \section{The \bench{} Benchmark}
 
-\textbf{Corpus.} We used the OpenAlex API~\cite{priem2022openalex} to download article-type works from 2010 to 2025 with an abstract and a primary topic among \nTopics{} wireless and IoT topics, including advanced wireless communication technologies, MIMO systems, millimetre-wave propagation, optical wireless communication, satellite communication, UAV networks, IoT and edge/fog computing, wireless sensor networks, vehicular networks, cognitive radio and age of information. Each work enters once, through its primary topic. Cursor pagination applied filters for primary topic, publication years 2010--2025, article type and abstract availability, at a cost of about 0.1 USD of API credit. All queries were run on 30 October 2026. Because OpenAlex records and classifications can change, the planned artifact includes the frozen work-ID list, yearly count tensors, cached semantic similarities, lexicon, analysis code and seeds. These support reproduction from the fixed snapshot; repeating the API query need not recover that snapshot. The final corpus has \nWorks{} works (Table~\ref{tab:topics}).
+\textbf{Corpus.} We used the OpenAlex API~\cite{priem2022openalex} to download article-type works from 2010 to 2025 with an abstract and a primary topic among \nTopics{} wireless and IoT topics, including advanced wireless communication technologies, MIMO systems, millimetre-wave propagation, optical wireless communication, satellite communication, UAV networks, IoT and edge/fog computing, wireless sensor networks, vehicular networks, cognitive radio and age of information. Each work enters once, through its primary topic. Cursor pagination applied filters for primary topic, publication years 2010--2025, article type and abstract availability, at a cost of about 0.1 USD of API credit. All queries were run on 30 October 2026. Because OpenAlex records and classifications can change, the released artifact (Section~\ref{sec:conclusion}) includes the frozen work-ID list, yearly count tensors, cached semantic similarities, lexicon, analysis code and seeds. These support reproduction from the fixed snapshot; repeating the API query need not recover that snapshot. The final corpus has \nWorks{} works (Table~\ref{tab:topics}).
 
 \begin{table}[t]
 \centering
@@ -111,7 +113,7 @@ The lexicon is held fixed across cutoffs, and a concept enters a cutoff only aft
 \begin{equation}
 \sum_{y=T+1}^{T+H} n_y(a,b) \;\ge\; k .
 \end{equation}
-Our main setting uses $m=50$, $g=0$, $H=3$ and $k=3$. Requiring three papers reduces sensitivity to one isolated mention; repeated incidental mentions can still satisfy the label. Section~\ref{sec:robust} varies each parameter.
+Our main setting uses $m=50$, $g=0$, $H=3$ and $k=3$. The support $m=50$ admits only concepts with a stable research community at $T$, so that a missing pair is not merely the product of two rare terms; at roughly 12,000 works per year it corresponds to a concept that a reader of the field would recognise. The tolerance $g=0$ keeps the strictest reading of a gap, namely no detected joint paper at all. The horizon $H=3$ matches the time scale of a research project or doctoral plan and the typical delay from submission to journal publication, and it leaves four test cutoffs whose windows are complete within 2010--2025. The threshold $k=3$ requires more than one isolated mention; repeated incidental mentions can still satisfy the label. Section~\ref{sec:robust} varies each parameter, and the conclusions hold across these settings.
 
 \textbf{Scores.} Every score is computed from counts up to $T$ only.
 \begin{itemize}
@@ -120,7 +122,7 @@ Our main setting uses $m=50$, $g=0$, $H=3$ and $k=3$. Requiring three papers red
 \item \emph{PPMI profile cosine}: each concept is represented by its positive pointwise mutual information~\cite{church1990word} with every other concept, and two concepts are compared by the cosine of these profiles. This is a weighted form of the common-neighbour idea~\cite{adamic2003friends}: concepts that keep the same company are likely to meet. \emph{Recent PPMI cosine} uses only the last three years.
 \item \emph{Adamic--Adar index}~\cite{adamic2003friends}: the sum of $1/\log d(z)$ over the concepts $z$ that have co-occurred with both $a$ and $b$ up to $T$, where $d(z)$ is the number of concepts $z$ has co-occurred with.
 \item \emph{Semantic similarity}: the cosine between sentence embeddings of each concept's name and patterns, computed with the \texttt{all-MiniLM-L6-v2} checkpoint~\cite{reimers2019sentence}.
-\item \emph{Learned forecaster}: an $\ell_2$-regularised logistic model ($C{=}1$, at most 2,000 solver iterations) with standardisation fitted on training rows only. Its seven inputs are expected co-occurrence, minimum log support, the two growth values, the two PPMI cosines and semantic similarity (plus the prior pair count $n_{\le T}(a,b)$ when $g{>}0$).
+\item \emph{Learned forecaster}: an $\ell_2$-regularised logistic model ($C{=}1$, at most 2,000 solver iterations) with standardisation fitted on training rows only. Its seven inputs are expected co-occurrence, minimum log support, the two growth values, the two PPMI cosines and semantic similarity (plus the prior pair count $n_{\le T}(a,b)$ when $g{>}0$). The seven inputs cover the three signal families used in link prediction (node popularity, recent node growth, and structural or semantic proximity), keep the model interpretable and keep the number of parameters small relative to the 1,571 to 2,896 training gaps available at the test cutoffs. Section~\ref{sec:drivers} tests whether further temporal features help.
 \end{itemize}
 We also evaluate two multi-feature baselines under the same protocol: logistic regression restricted to the four popularity and growth features, and gradient boosting (scikit-learn \texttt{HistGradientBoostingClassifier}, maximum depth 3, 200 iterations, learning rate 0.05) on the full feature set with fixed default hyperparameters.
 
@@ -132,15 +134,15 @@ We also evaluate two multi-feature baselines under the same protocol: logistic r
 
 \begin{figure}[t]
 \centering
-\begin{tikzpicture}[node distance=0.35cm, every node/.style={font=\scriptsize, align=center},
-  box/.style={draw, rounded corners=2pt, fill=blue!6, minimum height=0.95cm, text width=1.75cm}]
+\begin{tikzpicture}[node distance=0.35cm, every node/.style={font=\footnotesize, align=center},
+  box/.style={draw, rounded corners=2pt, fill=blue!6, minimum height=1.05cm, text width=1.9cm}]
 \node[box] (a) {OpenAlex\\15 topics\\2010 to 2025};
 \node[box, right=of a] (b) {Concept tagging\\(90 concepts,\\INISCOM areas)};
 \node[box, right=of b] (c) {Yearly counts\\$n_y(a)$, $n_y(a,b)$};
 \node[box, right=of c] (d) {Gaps at cutoff $T$\\features from\\counts $\le T$};
 \node[box, right=of d, fill=orange!12] (e) {Logistic\\forecaster\\(train $\le T{-}H$)};
 \draw[-latex] (a) -- (b); \draw[-latex] (b) -- (c); \draw[-latex] (c) -- (d); \draw[-latex] (d) -- (e);
-\node[below=0.45cm of d, text width=4.8cm, draw, dashed, rounded corners=2pt] (f) {Label: $\ge k$ joint papers in $T{+}1,\dots,T{+}H$};
+\node[below=0.45cm of d, text width=4.3cm, draw, dashed, rounded corners=2pt] (f) {Label: $\ge k$ joint papers\\in $T{+}1,\dots,T{+}H$};
 \draw[-latex, dashed] (c.south) |- (f.west);
 \draw[-latex, dashed] (f.east) -| (e.south);
 \end{tikzpicture}
@@ -155,13 +157,13 @@ We also evaluate two multi-feature baselines under the same protocol: logistic r
 \begin{figure}[t]
 \centering
 \begin{tikzpicture}
-\begin{axis}[name=left, width=0.48\textwidth, height=4.2cm, xlabel={Year}, ylabel={Share filled}, ymin=0, ymax=1,
-  title={\small Gaps open in \survT{}}, xtick={2014,2017,2020,2023,2025}, xticklabel style={/pgf/number format/1000 sep={}}, tick label style={font=\scriptsize}, label style={font=\small}]
+\begin{axis}[name=left, width=0.48\textwidth, height=4.8cm, xlabel={Year}, ylabel={Share filled}, ymin=0, ymax=1,
+  title={\small Gaps open in \survT{}}, xtick={2014,2017,2020,2023}, xticklabel style={/pgf/number format/1000 sep={}}, tick label style={font=\footnotesize}, label style={font=\small}]
 \addplot[thick, blue!70!black, mark=*, mark size=1.2pt] table[x=year, y=rate] {tables/survival.dat};
 \end{axis}
-\begin{axis}[at={(left.east)}, anchor=west, xshift=1.4cm, width=0.48\textwidth, height=4.2cm, ybar, bar width=9pt,
+\begin{axis}[at={(left.east)}, anchor=west, xshift=1.4cm, width=0.48\textwidth, height=4.8cm, ybar, bar width=9pt,
   xlabel={Expected co-occurrence quintile}, ylabel={Filled within 3 years}, ymin=0, xtick={1,2,3,4,5},
-  title={\small Mean over test cutoffs}, tick label style={font=\scriptsize}, label style={font=\small}]
+  title={\small Mean over test cutoffs}, tick label style={font=\footnotesize}, label style={font=\small}]
 \addplot[fill=orange!70, draw=orange!50!black] table[x=q, y=rate] {tables/quintile.dat};
 \end{axis}
 \end{tikzpicture}
@@ -197,7 +199,10 @@ Table~\ref{tab:main} compares the scores. The learned forecaster reaches mean AU
 
 Table~\ref{tab:ci} gives paired AUC-difference intervals. Pair resampling excludes zero against expected co-occurrence at every cutoff, and concept resampling does so at \ciClExpExcludeW{} cutoffs. Against the strongest single score, Adamic--Adar, the mean point-estimate gain is \aaGain{}, with concept intervals excluding zero at \ciClAaExcludeW{} cutoffs (the 2021 interval crosses zero and the 2019 lower bound is close to zero). By contrast, the full model's gain over popularity-and-growth logistic regression excludes zero at only \ciClLrpgExcludeW{} cutoff. Thus, while the full model outperforms every single score in mean AUC, its additional network and semantic features offer only a modest incremental gain over popularity and growth.
 
+We see three reasons for this small margin. First, the chance that a joint paper appears scales with the volume of work on each concept, so two concepts that are both large and expanding tend to meet by sheer volume; closure behaves like preferential attachment, which popularity and growth capture directly. Second, the 90-concept graph is dense, so neighbourhood scores such as PPMI cosine and Adamic--Adar largely restate how widely each concept is used and add little information beyond popularity. Third, with a few hundred gaps per cutoff and strong dependence between pairs, gains of two to three AUC points are hard to separate from noise. We therefore read the small margin as a finding rather than a shortcoming: a two-feature-family baseline is a strong reference that more elaborate gap-closure models should be required to beat.
+
 \subsection{What Drives the Forecast?}
+\label{sec:drivers}
 
 \begin{table}[t]
 \centering
@@ -208,7 +213,18 @@ Table~\ref{tab:ci} gives paired AUC-difference intervals. Pair resampling exclud
 \begin{minipage}{0.4\textwidth}\centering\input{tables/coef}\end{minipage}
 \end{table}
 
-Table~\ref{tab:ablation} shows the ablation and model weights. Removing growth lowers mean AUC to \ablNoGrowth{}; removing popularity lowers it to \ablNoPop{}. Growth alone reaches \ablOnlyGrowth{} and popularity alone \ablOnlyPop{}. Removing semantic similarity gives \ablNoSem{}, with no loss in performance. The largest positive weights belong to expected co-occurrence (\coefExpected{}), the faster concept's growth (\coefGrowthMax{}) and PPMI profile cosine (\coefProfile{}), indicating that combinations of popular or rapidly expanding concepts are the primary predictors of near-term closure.
+Table~\ref{tab:ablation} shows the ablation and model weights. Removing growth lowers mean AUC to \ablNoGrowth{}; removing popularity lowers it to \ablNoPop{}. Growth alone reaches \ablOnlyGrowth{} and popularity alone \ablOnlyPop{}. Removing semantic similarity gives \ablNoSem{}. This 0.002 change is far smaller than the spread across cutoffs and should be read as no effect rather than as harm. On its own, semantic similarity is close to chance (\semanticAUC{}, Table~\ref{tab:main}), and its weight in the full model is near zero (\coefSemantic{}): embeddings of concept names say how related two topics sound, not whether their research communities are moving towards each other, and what relatedness signal they carry is already present in the PPMI profiles. We keep the feature so that the comparison with embedding-based discovery methods remains visible; dropping it does not change any conclusion. The largest positive weights belong to expected co-occurrence (\coefExpected{}), the faster concept's growth (\coefGrowthMax{}) and PPMI profile cosine (\coefProfile{}), indicating that combinations of popular or rapidly expanding concepts are the primary predictors of near-term closure.
+
+\begin{table}[t]
+\centering
+\caption{Adding temporal features to the seven-feature forecaster (AUC per test cutoff and mean over cutoffs). Last column: number of cutoffs at which the 95\% concept-bootstrap interval for the AUC difference against the main model lies above / below zero.}
+\label{tab:temporal}
+\scriptsize
+\setlength{\tabcolsep}{3pt}
+\input{tables/temporal}
+\end{table}
+
+\emph{Additional temporal features.} The main model describes growth with a single three-year ratio. We tested four further groups, each computed from counts up to $T$ only and added one at a time under the same protocol (Table~\ref{tab:temporal}): one-year growth of each concept, the change of that growth (acceleration), concept age since first reaching five mentions per year, and the number of common neighbours gained in the last three years together with the growth of each concept's set of co-occurrence partners. One-year growth raises mean AUC to \tfShortAUC{}, and all four groups together also reach \tfAllAUC{}, but neither gain is consistent: concept-bootstrap intervals include zero at every earlier cutoff and lie below zero at 2022 for one-year growth (\tfShortLast{} against 0.870). Acceleration (\tfAccAUC{}), common-neighbour growth (\tfCnAUC{}) and concept age (\tfAgeAUC{}) do not help, and gradient boosting on all features reaches \tfGbmAUC{}. Finer temporal signals thus add variance more than information at this sample size, and we keep the seven-feature model specified before these tests.
 
 \begin{table}[t]
 \centering
@@ -290,6 +306,7 @@ Across the nine settings other than the 2013 vocabulary, the learned forecaster 
 \end{table}
 
 \subsection{What the Backtest Means for 6G Research Planning}
+\label{sec:planning}
 
 We trace three top-ranked 2022 pairs from Table~\ref{tab:examples} to their matched records in the frozen \nWorks{}-paper snapshot (zero detected joint mentions through 2022). In 2023--2025, RIS with semantic communication accumulated 26 joint-mention papers (23 same-sentence); age of information (AoI) with digital twins had 28 (15); and ISAC with wireless power transfer had 16 (12). Below we inspect two matched corpus records per pair (with DOIs, OpenAlex IDs and primary topics from Table~\ref{tab:topics}).
 
@@ -297,9 +314,11 @@ We trace three top-ranked 2022 pairs from Table~\ref{tab:examples} to their matc
 
 \emph{AoI and digital twins.} Li et al.~\cite{li2024satisfaction} (\texttt{W4387831770}, \texttt{T10273}) optimise digital-twin placement in mobile edge computing using an AoI-based service-satisfaction metric (dated 2023 in the snapshot from its online publication and printed in 2024). A second study~\cite{li2024query} (\texttt{W4396667043}, \texttt{T10273}) jointly optimises the freshness of twin-enabled query results and query-service delay under edge capacity constraints.
 
-\emph{ISAC and wireless power transfer.} Cui et al.~\cite{cui2024swipt} (\texttt{W4393955155}, \texttt{T11458}) analyse a vehicular NOMA--ISAC system with IRS-assisted simultaneous wireless information and power transfer (SWIPT), using time switching to power a sensing vehicle. Yaswanth et al.~\cite{yaswanth2025swipt} (\texttt{W4407690662}, \texttt{T11458}) optimise sensing and communication in an active/STAR-RIS-assisted MIMO system under energy-harvesting constraints.
+\emph{ISAC and wireless power transfer.} Cui et al.~\cite{cui2024swipt} (\texttt{W4393955155}, \texttt{T11458}) analyse a vehicular NOMA--ISAC system with RIS-assisted simultaneous wireless information and power transfer (SWIPT), using time switching to power a sensing vehicle. Yaswanth et al.~\cite{yaswanth2025swipt} (\texttt{W4407690662}, \texttt{T11458}) optimise sensing and communication in an active/STAR-RIS-assisted MIMO system under energy-harvesting constraints.
 
 As the 2022 preprint of Du et al.~\cite{du2023sensing} illustrates, a gap at cutoff $T$ reflects absence from the selected indexed article corpus rather than the earliest appearance of an idea across preprints or external venues. Table~\ref{tab:examples} also includes two top-ten false positives with zero joint mentions in 2023--2025: \emph{intrusion detection $\times$ semantic communication} (rank 5) and \emph{RIS $\times$ wearable} (rank 8). Decomposing their feature-to-logit contributions $c_j = w_j(x_j - \mu_j)/\sigma_j$ (each standardised feature value multiplied by its fitted $T{=}2022$ logistic coefficient, excluding the intercept) shows that \emph{intrusion detection $\times$ semantic communication} is elevated by PPMI profile cosine ($+1.93$) and faster-concept growth ($+1.57$, offsetting expected co-occurrence $-1.07$), whereas \emph{RIS $\times$ wearable} is driven by faster-concept growth ($+1.85$) and expected co-occurrence ($+1.20$). High scores can thus arise when a rapidly expanding concept shares third-party neighbours or volume with another layer without direct co-study. At the bottom of the ranking, pairs such as direction-of-arrival estimation with supply chains remain absent. High scores help track combinations entering indexed journals, while false positives and low-scoring omissions require domain judgment.
+
+\emph{Practical use of a score.} A closure score does not say whether a gap is worth pursuing; it says how crowded the combination is likely to become. We suggest three readings. (i) A \emph{high-scoring} gap should be monitored and searched for immediately, including preprints and conference venues outside the corpus, because others are probably already working on it, as the 2022 preprint of Du et al.\ shows. A researcher who still enters it should plan for fast publication or a clearly differentiated angle, such as a specific system model or deployment setting. (ii) A high-scoring gap that stays open, like the two false positives above, deserves a short feasibility check: if its score comes mainly from shared neighbours or the growth of one concept, the missing link may reflect a real technical barrier or a mismatch between layers (intrusion detection operates on traffic, semantic communication on transmitted meaning), and a convincing bridge would then be a genuine contribution. (iii) A \emph{low-scoring} gap is either a niche that the field is unlikely to contest or a combination with no technical meaning; deciding which needs domain expertise, and only the first kind is a candidate for a long-term agenda. In all cases the score is a triage signal for literature inspection, not a recommendation to pursue or avoid a topic.
 
 \subsection{Forward-Window Ranking for 2026 to 2028}
 
@@ -310,9 +329,9 @@ Finally, we trained the forecaster on cutoffs 2013--2022 and scored the \fcGaps{
 \section{Discussion and Limitations}
 \label{sec:limits}
 
-\textbf{Label validity and research utility.} Joint mentions can reflect a shared technical design, background discussion, a survey or an incidental list, and neither the same-sentence filter nor the survey-title filter can fully separate these cases. Our paper traces in Section 5.7 illustrate substantive integration in three closed gaps, but a blinded human annotation study and an expert decision evaluation remain necessary to measure label precision and downstream planning utility. Claim-level verification systems such as ESV-Gap~\cite{le2027esvgap} address a complementary evidential question.
+\textbf{Label validity and research utility.} Joint mentions can reflect a shared technical design, background discussion, a survey or an incidental list, and neither the same-sentence filter nor the survey-title filter can fully separate these cases. Our paper traces in Section~\ref{sec:planning} illustrate substantive integration in three closed gaps, but a blinded human annotation study and an expert decision evaluation remain necessary to measure label precision and downstream planning utility. Claim-level verification systems such as ESV-Gap~\cite{le2027esvgap} address a complementary evidential question.
 
-\textbf{Lexical and retrospective resources.} Pattern matching misses paraphrases and can confuse ambiguous acronyms, and such errors may correlate with concept popularity or community-specific terminology. In addition, the 90-concept lexicon and pretrained sentence encoder are retrospective resources; the 2013 vocabulary check and random concept subsets assess sensitivity within this corpus, but do not reconstruct historical vocabularies or test generalisation to external corpora.
+\textbf{Lexical and retrospective resources.} Pattern matching misses paraphrases and can confuse ambiguous acronyms, and such errors may correlate with concept popularity or community-specific terminology. In addition, the 90-concept lexicon and pretrained sentence encoder are retrospective resources; the 2013 vocabulary check and random concept subsets assess sensitivity within this corpus, but do not reconstruct historical vocabularies or test generalisation to external corpora. A fixed list also cannot see terminology that emerges during a forecast window (large language models entered our corpus only recently). Future versions could replace the hand-written lexicon with flexible concept extraction, for example a scientific named-entity recogniser or a large language model that extracts and normalises technique names from titles and abstracts, retrained or re-run at each cutoff on text published up to $T$ so that the vocabulary itself evolves without leaking future terms. New concepts would then enter the gap set once they reach the support threshold $m$, and the current 90-concept lexicon would serve as a high-precision reference for measuring the extractor's agreement.
 
 \textbf{Model scope.} The logistic forecaster relies on standard engineered features and fixed hyperparameters. Its strong performance relative to a default gradient-boosting baseline does not rule out gains from tuned nonlinear ensembles or temporal graph neural networks, and we do not claim algorithmic novelty over general link-prediction frameworks.
 
@@ -321,8 +340,9 @@ Finally, we trained the forecaster on cutoffs 2013--2022 and scored the \fcGaps{
 \textbf{Small and dependent test sets.} Each cutoff has a few hundred gaps, and pairs share concepts and recur across cutoffs with overlapping windows. Concept bootstrap accounts for shared-endpoint dependence within each cutoff conditional on the fitted models, without adjusting for training variance or cross-year correlation.
 
 \section{Conclusion}
+\label{sec:conclusion}
 
-In this 6G and IoT corpus, between \fillMin{}\% and \fillMax{}\% of established concept pairs with no prior joint mentions cross a three-paper co-occurrence threshold within three years. Combining concept popularity and recent growth provides substantially stronger closure discrimination than single-score heuristics: the full logistic forecaster reaches mean AUC \learnedAUC{} compared with \aaAUC{} for Adamic--Adar (with concept-bootstrap intervals excluding zero at \ciClAaExcludeW{} of four test cutoffs), while most of this gain is already captured by popularity and growth (\lrpgAUC{}). Across \subN{} fixed-seed concept subsets, the model maintains a median mean AUC of \subLearnedMed{}. Together, \bench{} and our backtest offer a domain-specific benchmark and empirical baseline for tracking how quickly missing technical combinations close in the wireless and IoT literature. Future work will focus on human-annotated label validation and expert evaluation of closure forecasts in research planning. The analysis code, lexicon, frozen work-ID list, count tensors, cached semantic similarities and paper-level evidence traces will be released upon publication.
+In this 6G and IoT corpus, between \fillMin{}\% and \fillMax{}\% of established concept pairs with no prior joint mentions cross a three-paper co-occurrence threshold within three years. Combining concept popularity and recent growth provides substantially stronger closure discrimination than single-score heuristics: the full logistic forecaster reaches mean AUC \learnedAUC{} compared with \aaAUC{} for Adamic--Adar (with concept-bootstrap intervals excluding zero at \ciClAaExcludeW{} of four test cutoffs), while most of this gain is already captured by popularity and growth (\lrpgAUC{}). Across \subN{} fixed-seed concept subsets, the model maintains a median mean AUC of \subLearnedMed{}. Together, \bench{} and our backtest offer a domain-specific benchmark and empirical baseline for tracking how quickly missing technical combinations close in the wireless and IoT literature. Future work will focus on human-annotated label validation and expert evaluation of closure forecasts in research planning. The analysis code, lexicon, frozen work-ID list, count tensors, cached semantic similarities, result files and paper-level evidence traces are available at \url{https://github.com/hoale-torii-4/research-paper-gap} (directory \texttt{ESV-Gap/iniscom}).
 
 \begin{credits}
 \subsubsection{\ackname} AI-based writing and coding assistants were used for language editing, code development and assistance with literature search. Responsibility for the study and the final manuscript rests with the authors.

@@ -1,0 +1,15 @@
+\begin{tabular}{lccccccc}
+\toprule
+Feature set & 2019 & 2020 & 2021 & 2022 & AUC & AP & CI${>}0$ / ${<}0$\\
+\midrule
+Seven features (main model) & 0.734 & 0.768 & 0.863 & 0.870 & 0.809 & 0.524 & --\\
+\midrule
++ one-year growth & 0.785 & 0.797 & 0.881 & 0.835 & 0.824 & 0.549 & 0 / 1\\
++ growth acceleration & 0.744 & 0.769 & 0.864 & 0.856 & 0.808 & 0.537 & 0 / 0\\
++ concept age & 0.705 & 0.736 & 0.834 & 0.860 & 0.784 & 0.506 & 0 / 0\\
++ common-neighbour growth & 0.716 & 0.770 & 0.853 & 0.868 & 0.801 & 0.517 & 0 / 0\\
++ all four groups & 0.763 & 0.806 & 0.890 & 0.836 & 0.824 & 0.555 & 0 / 0\\
+\midrule
+Temporal features only & 0.671 & 0.749 & 0.807 & 0.724 & 0.738 & 0.442 & 0 / 1\\
+\bottomrule
+\end{tabular}

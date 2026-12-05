@@ -1,0 +1,14 @@
+{
+  "status": "passed",
+  "pdf_sha256": "016a85218c10fae26567bf9a67985360255ebb8b8e80e13eb07e791cad96de86",
+  "rendered_pages": 16,
+  "render_dpi": 120,
+  "visual_review": "All 16 pages inspected; tables, figures, references and margins readable; no clipping or overlap seen",
+  "analysis_hashes_current": true,
+  "source_archive_hash_current": true,
+  "notes": [
+    "Main AUC and prior confidence intervals reproduced exactly",
+    "Standard third-person self-citation retained",
+    "No independent human annotation or expert utility evaluation"
+  ]
+}
